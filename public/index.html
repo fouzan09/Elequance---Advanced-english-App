@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eloquence 90</title>
+<meta name="claude:search" content="A 90-day English fluency programme in one app: each day brings six missions covering refined vocabulary, an eloquence lesson, sentence upgrade drills, shadowing a model speaker, a timed speaking challenge with filler-word and pace analysis, and a writing task. A Claude coach grades answers, a conversation partner role-plays real situations, and spaced-repetition flashcards keep new words. Deep teal river design with a winding 90-stone journey map, streaks, XP and levels.">
+<meta name="theme-color" content="#0d5263">
+<!--hosted--><script>window.ELOQ_HOSTED=true</script><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Eloquence 90"><!--/hosted-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061a1f);--ink:light-dark(#0b2228,#e6f2f3);--mut:light-dark(#4b6970,#94b4b9);--line:light-dark(#d3e2e4,#1b3a41);--card:light-dark(#f1f7f7,#0b252b);--riv:light-dark(#0d5263,#0a3743);--bar:light-dark(#0d5263,#4cc6d6);--foam:#cdeef2;--acc:#ff6a45;--acc2:light-dark(#c13a19,#ff8f72);--ok:light-dark(#0b7d61,#43d2a8);--d:"Fraunces",Georgia,"Times New Roman",serif;--b:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--b);overflow-x:clip}
+h1,h2,h3{font-family:var(--d);font-weight:650;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.4vw,52px)}
+h2{font-size:clamp(24px,3vw,32px)}
+h3{font-size:22px}
+p{margin:.5em 0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{display:block;position:sticky;top:0;z-index:20;background:var(--riv);color:#fff;border-bottom:1px solid rgb(255 255 255/.08)}
+.bar{display:flex;align-items:center;gap:6px 24px;flex-wrap:wrap;min-height:60px}
+.brand{font:650 23px var(--d);color:#fff;text-decoration:none;padding:8px 0}
+.brand span{color:var(--acc);margin-left:3px}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--foam);text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav a[aria-current]{background:rgb(255 255 255/.14);color:#fff}
+nav a:hover{color:#fff}
+nav a:focus-visible,.brand:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{background:var(--riv);color:#fff;padding-block:clamp(22px,3.6vw,44px)}
+.lead{color:var(--foam);font-size:17px;max-width:62ch}
+.hrow{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-end}
+.hrow h1 small{font-size:.42em;color:var(--foam);font-weight:500}
+.ph{color:var(--foam);font-weight:600;margin:0 0 8px}
+.theme{color:#fff;font-size:17px;max-width:42ch;margin:.6em 0 0}
+.dnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.dnav button{font:600 14px var(--b);color:var(--foam);background:rgb(255 255 255/.08);border:0;border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.dnav button:hover{background:rgb(255 255 255/.16);color:#fff}
+.dnav button:disabled{opacity:.35;cursor:default}
+.dnav button:focus-visible{outline:3px solid var(--acc)}
+dl.stats{display:grid;grid-template-columns:repeat(4,minmax(0,auto));gap:14px 32px;margin:0}
+dl.stats div{display:flex;flex-direction:column-reverse}
+dl.stats dd{margin:0;font:650 clamp(28px,3.6vw,38px)/1 var(--d)}
+dl.stats dt{color:var(--foam);font-size:14px;margin-top:4px;max-width:16ch}
+#river{display:block;width:100%;margin-top:18px;overflow:visible}
+#river circle[data-day]{cursor:pointer}
+.pulse{animation:pulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.6)}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:.6}*{scroll-behavior:auto!important}}
+.sec{padding-block:clamp(26px,4vw,52px)}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:18px}
+.sh p{color:var(--mut);margin:0}
+.sh input{max-width:340px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;grid-auto-flow:dense}
+.m{background:var(--card);border:1px solid var(--line);border-radius:18px}
+.m.open{grid-column:1/-1;background:var(--bg);border-color:var(--bar)}
+.mh{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center;width:100%;padding:18px;cursor:pointer;border-radius:18px}
+.mh:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tick{grid-row:1/span 2;width:32px;height:32px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:#fff}
+.m.done .tick{background:var(--ok);border-color:var(--ok)}
+.mh b{font:650 21px/1.15 var(--d)}
+.mh small{grid-column:2;color:var(--mut);font-size:15px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.m.open .mh small{-webkit-line-clamp:unset}
+.xp{grid-row:1/span 2;grid-column:3;font-weight:700;color:var(--acc2);font-size:14px;white-space:nowrap}
+.m.done .xp{color:var(--ok)}
+.mb{padding:4px 18px 24px;border-top:1px solid var(--line);margin:0 18px;padding-inline:0;padding-top:18px}
+textarea,input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;width:100%}
+textarea{resize:vertical;line-height:1.5;display:block}
+textarea:focus,input:focus{outline:none;border-color:var(--bar);box-shadow:0 0 0 3px color-mix(in srgb,var(--bar) 25%,transparent)}
+label{display:block;font-weight:600;font-size:15px;margin:16px 0 6px}
+.btn{font:600 15px var(--b);min-height:44px;padding:9px 18px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#230b03}
+.btn.pri:hover{background:#ff7f5f}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible,.ic:focus-visible,.mic:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ic{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:transparent;color:inherit;cursor:pointer;display:inline-grid;place-items:center;vertical-align:middle}
+.ic:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.row.end{justify-content:flex-end}
+.mic{font:600 15px var(--b);display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 16px;border-radius:999px;border:0;background:var(--riv);color:#fff;cursor:pointer;flex:none}
+.mic.on{background:var(--acc);color:#230b03}
+.mic.big{padding:14px 24px;font-size:17px}
+.mic-row{display:flex;gap:10px;align-items:flex-end}
+.mic-row textarea{flex:1}
+body:not(.has-ai) .ai{display:none!important}
+body:not(.has-mic) .mic{display:none!important}
+.needai{display:none;color:var(--mut);font-size:15px}
+body.ai-off .needai{display:block}
+.word{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.wh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.wh h3{font-size:clamp(30px,4vw,40px)}
+.pos{color:var(--mut);font-style:italic}
+.mean{font-size:18px;margin:.4em 0}
+.ex{color:var(--mut);font-style:italic}
+.rule{font-size:19px;max-width:64ch}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:14px 0}
+.pair p{margin:0;padding:14px 16px;border-radius:14px;background:var(--card)}
+.pair span,.model span,.better span,.upg>span,.yours span,.warm span,.cn span{display:block;font-size:13px;font-weight:700;color:var(--mut);margin-bottom:2px}
+.weak{color:var(--mut);text-decoration:line-through;text-decoration-color:var(--acc)}
+.weak span{text-decoration:none}
+.strong{font-size:18px;font-weight:600}
+.up{padding:14px 0;border-bottom:1px solid var(--line)}
+.plain{font:500 20px/1.3 var(--d);margin:0 0 10px}
+.model,.better{margin-top:10px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--ok) 12%,transparent);font-weight:600}
+.warm{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border-radius:14px;padding:10px 14px}
+.warm p{margin:0;flex:1;font-style:italic}
+blockquote{margin:16px 0 4px;font:500 clamp(20px,2.4vw,26px)/1.4 var(--d);max-width:46ch}
+blockquote.blur{filter:blur(7px);user-select:none}
+.topic{font:500 clamp(21px,2.4vw,26px)/1.3 var(--d);margin:0 0 6px;max-width:48ch}
+.focus{color:var(--mut)}
+.rec{display:flex;align-items:center;gap:16px;margin-top:10px;flex-wrap:wrap}
+.rec output{font:650 32px var(--d);font-variant-numeric:tabular-nums}
+.meta{color:var(--mut);font-size:15px}
+.err{color:var(--acc2);font-weight:600}
+.good{color:var(--ok);font-weight:600}
+.res{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 28px;align-items:center;margin-top:18px;padding:18px;border-radius:16px;background:var(--card)}
+.score b{display:block;font:650 56px/1 var(--d);color:var(--acc2)}
+.score span{font-weight:700}
+.mts{display:grid;gap:10px}
+.mt{display:grid;grid-template-columns:6.5em minmax(0,1fr) 2.2em;gap:2px 12px;align-items:center}
+.mt span{font-weight:600}
+.mt em{font-style:normal;font-weight:700;text-align:right}
+.mt small{grid-column:2/-1;color:var(--mut);font-size:14px}
+.track{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;border-radius:99px;background:var(--bar)}
+.hl{font-size:17px;line-height:1.75;max-width:70ch}
+.res .hl{grid-column:1/-1;margin:0}
+mark.f{background:color-mix(in srgb,var(--acc) 32%,transparent);color:inherit;border-radius:4px;padding:0 2px}
+u.w{text-decoration:underline wavy var(--acc);text-underline-offset:4px;cursor:help}
+b.lx{color:var(--ok)}
+.tips{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.tips li b{color:var(--acc2)}
+.coach{margin-top:16px}
+.cv{font-size:18px}
+.cv b{font:650 34px var(--d);color:var(--acc2);margin-right:8px}
+.fix{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.fix s{color:var(--mut);text-decoration-color:var(--acc)}
+.fix b{color:var(--ok);font-size:17px}
+.fix small{color:var(--mut);font-size:14px}
+.upg{margin-top:14px;padding:16px;border-radius:14px;background:var(--card)}
+.upg p{font:500 19px/1.5 var(--d);margin:4px 0 0}
+.pill{display:inline-block;background:var(--ink);color:var(--bg);border-radius:99px;padding:0 9px;font-size:14px}
+.rev{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:18px;padding:16px 20px;border-radius:18px;background:var(--riv);color:#fff}
+.rev p{margin:0}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
+.pgrid .chat{grid-row:span 2}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.4vw,28px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chatlog{display:flex;flex-direction:column;gap:12px;max-height:460px;min-height:180px;overflow-y:auto;padding:14px;border-radius:16px;background:var(--bg);border:1px solid var(--line);margin-bottom:12px}
+.bub{max-width:88%;padding:12px 14px;border-radius:16px}
+.bub p{margin:0}
+.bub.p{align-self:flex-start;background:var(--card);display:flex;gap:6px;align-items:flex-start}
+.bub.u{align-self:flex-end;background:var(--riv);color:#fff}
+.bub small{display:block;margin-top:6px;color:var(--foam);font-size:14px}
+.cn{margin-top:8px;padding:8px 10px;border-radius:10px;background:rgb(255 255 255/.12);font-weight:600}
+.cn span{color:var(--foam)}
+.empty{color:var(--mut);margin:auto 0;text-align:center}
+.whero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 40px;align-items:center}
+.fc{background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.14);border-radius:22px;padding:clamp(20px,3vw,32px);min-height:270px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.fc h2{font-size:clamp(38px,5vw,54px)}
+.fc .pos,.fc .meta,.fc .ex{color:var(--foam)}
+.fc .mean{font-size:19px}
+.yours{background:rgb(255 255 255/.08);border-radius:12px;padding:10px 12px;margin:6px 0}
+.yours span{color:var(--foam)}
+.grades{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.fc.empty{justify-content:center;text-align:left}
+.lexgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.lx-i{background:var(--card);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;align-items:start}
+.lx-i h3{font-size:22px}
+.lx-i p{grid-column:1/-1;margin:2px 0 0;font-size:15px}
+.st{font-size:13px;font-weight:700;color:var(--mut)}
+.st.m{color:var(--ok)}
+.st.l{color:var(--acc2)}
+.jgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;margin-top:24px;align-items:start}
+.cal{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px}
+.cd{aspect-ratio:1;border:0;border-radius:7px;font:600 12px var(--b);color:var(--riv);background:rgb(205 238 242/calc(var(--f)*.85 + .1));cursor:pointer;padding:0;min-height:22px}
+.cd.fut{color:var(--foam);background:rgb(255 255 255/.05)}
+.cd.now{outline:3px solid var(--acc);outline-offset:1px}
+.cd:focus-visible{outline:3px solid #fff}
+.calkey{color:var(--foam);font-size:14px;margin-top:10px}
+.skills{display:grid;gap:16px}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.sk b{font:650 30px/1 var(--d)}
+.sk span{color:var(--foam);align-self:end}
+.sk .track{grid-column:1/-1;background:rgb(255 255 255/.14)}
+.sk .track i{background:var(--foam)}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0 36px}
+.phase{background:var(--card);border-radius:18px;padding:18px}
+.phase.cur{background:var(--riv);color:#fff}
+.phase.cur .meta,.phase.cur .wk small{color:var(--foam)}
+.phase.cur .track{background:rgb(255 255 255/.16)}
+.phase.cur .track i{background:var(--foam)}
+.wk{margin-top:12px}
+.wk p{margin:0 0 4px;font-weight:600;font-size:15px}
+.wk small{color:var(--mut);font-weight:500}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin:16px 0}
+.cmp div{background:var(--card);border-radius:16px;padding:16px}
+.cmp b{font:650 40px var(--d);color:var(--acc2)}
+.cmp p{font-style:italic;color:var(--mut)}
+.tr{display:grid;grid-template-columns:5em minmax(0,1fr) 2.4em minmax(0,13em);gap:4px 12px;align-items:center;padding:6px 0}
+.tr em{font-style:normal;font-weight:700;text-align:right}
+.tr small{color:var(--mut)}
+#trend{margin-bottom:36px}
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:16px}
+.set>div{background:var(--card);border-radius:18px;padding:18px}
+.set h3{font-size:20px}
+.set input[type=date]{max-width:200px}
+.inst{font:600 14px var(--b);background:var(--acc);color:#230b03;border:0;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer}
+.inst:focus-visible{outline:3px solid #fff;outline-offset:2px}
+body:not(.hosted) .hostonly{display:none!important}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,calc(100% + 40px));opacity:0;visibility:hidden;background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-weight:600;z-index:50;transition:transform .25s,opacity .25s,visibility .25s;max-width:calc(100vw - 32px);text-align:center;pointer-events:none}
+#toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+@media (prefers-reduced-motion:reduce){#toast{transition:none}}
+@media (min-width:861px){.pgrid .chat{position:sticky;top:76px}}
+@media (max-width:860px){.pgrid,.whero,.jgrid{grid-template-columns:minmax(0,1fr)}.pgrid .chat{grid-row:auto}dl.stats{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}}
+@media (max-width:600px){.cal{grid-template-columns:repeat(10,minmax(0,1fr))}.res{grid-template-columns:minmax(0,1fr)}.tr{grid-template-columns:4.5em minmax(0,1fr) 2.2em}.tr small{grid-column:2/-1}.bar{padding-block:4px}nav a{padding:8px 11px}.mic-row{flex-direction:column;align-items:stretch}}
+</style>
+</head>
+<body>
+<claude-header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#today">Eloquence<span>90</span></a>
+    <button id="installbtn" class="inst" hidden>Install app</button>
+    <nav id="nav" aria-label="Sections"><a href="#today">Today</a><a href="#practice">Practice</a><a href="#words">Words</a><a href="#journey">Journey</a></nav>
+  </div>
+</claude-header>
+<main>
+<section id="v-today" class="view">
+  <div class="band">
+    <div class="wrap">
+      <div class="hrow">
+        <div>
+          <p class="ph" id="hphase">Phase one · Clarity</p>
+          <h1><span id="hday">Day 1</span> <small>of 90</small></h1>
+          <p class="theme" id="htheme">Week 1: Kill the filler</p>
+          <div class="dnav"><button data-act="prev" id="prevd">‹ Previous day</button><button data-act="gotoday" id="backtoday" hidden>Back to today</button><button data-act="next" id="nextd">Next day ›</button></div>
+        </div>
+        <dl class="stats" id="stats"></dl>
+      </div>
+      <svg id="river" role="img" aria-label="Your 90-day journey as a river of stepping stones"></svg>
+    </div>
+  </div>
+  <div class="wrap sec">
+    <div class="sh"><h2>Today’s missions</h2><p id="mprog"></p></div>
+    <div id="missions" class="mgrid"></div>
+    <div id="revbar"></div>
+  </div>
+</section>
+
+<section id="v-practice" class="view" hidden>
+  <div class="band"><div class="wrap">
+    <h1>Practice studio</h1>
+    <p class="lead">Talk with a partner who coaches every line, polish anything you write, and drill fresh upgrades whenever you have ten spare minutes.</p>
+  </div></div>
+  <div class="wrap sec pgrid">
+    <article class="tool chat">
+      <h2>Conversation partner</h2>
+      <p class="meta">Choose a scene. Your partner stays in character, and after each reply you see a superior version of what you said.</p>
+      <div class="chips" id="scen"></div>
+      <div class="chatlog" id="chatlog" aria-live="polite"></div>
+      <p class="needai">The conversation partner runs on Claude. Open this page on claude.ai, signed in, to talk with it.</p>
+      <div class="mic-row"><label class="sr" for="chatin">Your reply</label><textarea id="chatin" rows="2" placeholder="Your reply…"></textarea><button class="mic" data-act="mic" data-for="chatin" data-label="Speak"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Speak</span></button></div>
+      <div class="row"><button class="btn ai" data-act="begin" id="beginbtn">Begin scene</button><button class="btn pri ai" data-act="send" id="sendbtn">Send reply</button></div>
+      <p class="err" id="chaterr"></p>
+    </article>
+    <article class="tool">
+      <h2>Polish anything</h2>
+      <p class="meta">Paste a message, an email or a thought. Get it back in superior English, with the reasons.</p>
+      <div class="chips" id="tones"></div>
+      <label for="poin">Your text</label>
+      <textarea id="poin" rows="5" data-draft="poin" placeholder="e.g. Hi, I wanted to ask if maybe we can move the meeting because I have a lot of stuff on Friday."></textarea>
+      <div class="row"><button class="btn pri" data-act="polish">Polish it</button></div>
+      <div id="poout"></div>
+    </article>
+    <article class="tool">
+      <h2>Fresh drills</h2>
+      <p class="meta">Five new plain sentences to elevate. Add a topic to make them yours.</p>
+      <label for="drtopic">Topic (optional)</label>
+      <input id="drtopic" placeholder="e.g. work meetings, travel, cricket">
+      <div class="row"><button class="btn pri" data-act="drill">Give me five</button></div>
+      <p class="err" id="drerr"></p>
+      <div id="drlist"></div>
+    </article>
+  </div>
+</section>
+
+<section id="v-words" class="view" hidden>
+  <div class="band"><div class="wrap whero">
+    <div><h1>Your lexicon</h1><p class="lead" id="lexsum"></p></div>
+    <div id="flash"></div>
+  </div></div>
+  <div class="wrap sec">
+    <div class="sh"><h2>Every word so far</h2><label class="sr" for="lexq">Search words</label><input id="lexq" type="search" placeholder="Search words or meanings"></div>
+    <div id="lexlist" class="lexgrid"></div>
+  </div>
+</section>
+
+<section id="v-journey" class="view" hidden>
+  <div class="band"><div class="wrap">
+    <h1 id="jtitle">Your journey</h1>
+    <p class="lead" id="jsub"></p>
+    <div class="jgrid">
+      <div><div id="cal" class="cal"></div><p class="calkey">Each square is a day. The brighter it is, the more missions you finished. Tap one to open it.</p></div>
+      <div id="skills" class="skills"></div>
+    </div>
+  </div></div>
+  <div class="wrap sec">
+    <h2>The plan</h2>
+    <div id="plan" class="plan"></div>
+    <h2>Your speaking, session by session</h2>
+    <div id="cmp"></div>
+    <div id="trend"></div>
+    <h2>Settings</h2>
+    <div class="set">
+      <div><h3>Start date</h3><p class="meta">Move it if you began earlier, or to start a fresh run.</p><label class="sr" for="startd">Start date</label><div class="row"><input type="date" id="startd"><button class="btn" data-act="savestart">Save</button></div></div>
+      <div><h3>Where your progress lives</h3><p class="meta" id="sync">Saved in this browser.</p><p class="meta hostonly">Speech-to-text uses your browser’s built-in recognition (Chrome sends the audio to Google to transcribe it). Text you send to the coach is processed by Claude. Nothing else leaves your device.</p></div>
+      <div class="hostonly"><h3>Install as an app</h3><p class="meta">On Android or a computer, press Install app at the top, or use your browser menu and choose Install. On iPhone or iPad, open this site in Safari, tap Share, then Add to Home Screen. It then opens full screen and works offline.</p></div>
+      <div><h3>Backup</h3><div class="row"><button class="btn" data-act="copyall">Copy my progress</button></div><label for="restorein">Restore from a copied backup</label><textarea id="restorein" rows="2"></textarea><div class="row"><button class="btn" data-act="restore">Restore</button></div></div>
+      <div><h3>Start over</h3><p class="meta">Erases every mission, word and score.</p><div class="row" id="resetrow"><button class="btn" data-act="reset">Reset all progress</button></div></div>
+    </div>
+  </div>
+</section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=s=>s.trim().split('\n').map(l=>l.split('|').map(x=>x.trim()));
+const SPK='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const MIC='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const CHK='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+const WORDS=L(`
+articulate|adjective|able to express ideas clearly and fluently|She gave an articulate defence of her plan.
+concise|adjective|giving a lot of information in few words|Keep your answer concise and direct.
+eloquent|adjective|fluent and persuasive in speaking or writing|His eloquent toast moved the whole room.
+succinct|adjective|briefly and clearly expressed|Her succinct summary saved us an hour.
+meticulous|adjective|showing great attention to detail|He is meticulous about every figure in the report.
+candid|adjective|truthful and straightforward; frank|Thank you for your candid feedback.
+pragmatic|adjective|dealing with things sensibly and realistically|We need a pragmatic solution, not a perfect one.
+diligent|adjective|showing care and effort in one's work|A diligent student reviews every single day.
+superb|adjective|excellent; of the highest quality|The service was superb from start to finish.
+dreadful|adjective|extremely bad or serious|The traffic this morning was dreadful.
+ambiguous|adjective|open to more than one interpretation|The instructions were ambiguous, so we asked again.
+coherent|adjective|logical and consistent; easy to follow|Present your ideas in a coherent order.
+compelling|adjective|powerfully convincing or attention-holding|She made a compelling case for change.
+nuance|noun|a subtle difference in meaning or expression|He understood every nuance of the argument.
+resilient|adjective|able to recover quickly from difficulty|Children are remarkably resilient.
+tenacious|adjective|holding firmly to a goal; persistent|Her tenacious effort finally paid off.
+alleviate|verb|to make suffering or a problem less severe|A short walk can alleviate stress.
+exacerbate|verb|to make a problem worse|Shouting will only exacerbate the situation.
+prudent|adjective|acting with care and thought for the future|It would be prudent to save some money.
+reluctant|adjective|unwilling and hesitant|He was reluctant to admit his mistake.
+inevitable|adjective|certain to happen; unavoidable|Change is inevitable; growth is optional.
+feasible|adjective|possible to do easily or conveniently|Is the plan feasible within our budget?
+adept|adjective|very skilled or proficient|She is adept at handling difficult clients.
+inept|adjective|lacking skill; clumsy|His inept handling of the crisis cost him dearly.
+advocate|verb|to publicly recommend or support|I advocate a slower, steadier approach.
+undermine|verb|to weaken gradually or secretly|Constant criticism can undermine confidence.
+scrutinize|verb|to examine closely and thoroughly|Investors will scrutinize every number.
+contemplate|verb|to think deeply about|She sat by the window, contemplating her future.
+substantial|adjective|of considerable importance, size or worth|We made substantial progress this week.
+negligible|adjective|so small as to be not worth considering|The difference in cost is negligible.
+pivotal|adjective|of crucial importance|That meeting was a pivotal moment in my career.
+paramount|adjective|more important than anything else|Safety is paramount.
+concede|verb|to admit that something is true, often reluctantly|I concede that you have a point.
+assert|verb|to state a fact or belief confidently|She asserted her right to speak.
+elated|adjective|extremely happy and excited|We were elated by the news.
+despondent|adjective|in low spirits from loss of hope|After the rejection, he felt despondent.
+wistful|adjective|having a gentle, longing sadness|She gave a wistful smile at the old photograph.
+content|adjective|in a state of peaceful happiness|I'm content with a quiet evening at home.
+obtain|verb|to get or acquire|You must obtain permission first.
+grasp|verb|to understand fully|It took me a while to grasp the concept.
+profound|adjective|very great or intense; showing deep insight|Her words had a profound effect on me.
+trivial|adjective|of little value or importance|Don't waste time on trivial details.
+lucid|adjective|expressed clearly; easy to understand|He gave a lucid explanation of a complex topic.
+convoluted|adjective|extremely complex and difficult to follow|The plot was so convoluted that I lost track.
+elaborate|verb|to add more detail to something said|Could you elaborate on that point?
+emphasize|verb|to give special importance to|I want to emphasize one key point.
+juxtapose|verb|to place side by side for contrasting effect|The film juxtaposes wealth and poverty.
+cohesive|adjective|forming a united whole|The team became a cohesive unit.
+redundant|adjective|no longer needed; unnecessarily repetitive|Delete the redundant sentences.
+impeccable|adjective|of the highest standard; flawless|His manners were impeccable.
+understated|adjective|presented subtly, not showily|She wore an understated, elegant dress.
+vivid|adjective|producing powerful, clear images in the mind|He gave a vivid account of the journey.
+poignant|adjective|evoking a keen sense of sadness or regret|It was a poignant farewell.
+striking|adjective|attracting attention by being unusual or impressive|There is a striking similarity between them.
+deliberate|adjective|done consciously and intentionally|Every pause in her speech was deliberate.
+spontaneous|adjective|done without planning, from a sudden impulse|The audience burst into spontaneous applause.
+moreover|adverb|in addition; further|The plan is affordable; moreover, it's quick.
+nevertheless|adverb|in spite of that; however|It was risky; nevertheless, we went ahead.
+consequently|adverb|as a result|He overslept and consequently missed the train.
+notwithstanding|preposition|in spite of|Notwithstanding the rain, the event was a success.
+albeit|conjunction|although|It was a victory, albeit a narrow one.
+whereas|conjunction|in contrast with the fact that|She loves the city, whereas he prefers the coast.
+thereby|adverb|by that means; as a result of that|He resigned, thereby avoiding a scandal.
+hence|adverb|for this reason|The road was closed; hence the delay.
+ultimately|adverb|finally; in the end|Ultimately, the decision is yours.
+subsequently|adverb|after something has happened|He was arrested and subsequently released.
+arguably|adverb|it may be argued that|She is arguably the finest pianist of her generation.
+invariably|adverb|in every case; always|He is invariably late.
+inherently|adverb|in a permanent, essential way|No plan is inherently perfect.
+predominantly|adverb|mainly; for the most part|The audience was predominantly young.
+serendipity|noun|finding something good without looking for it|Meeting my co-founder was pure serendipity.
+ubiquitous|adjective|present or found everywhere|Smartphones are now ubiquitous.
+quintessential|adjective|the most perfect example of a quality|It was the quintessential English garden.
+ephemeral|adjective|lasting for a very short time|Fame on social media is often ephemeral.
+authenticity|noun|the quality of being genuine|Audiences respond to authenticity.
+integrity|noun|honesty and strong moral principles|She is a woman of great integrity.
+humility|noun|a modest view of one's own importance|True experts speak with humility.
+empathy|noun|the ability to understand and share another's feelings|Good leaders show empathy.
+composure|noun|the state of being calm and in control|She kept her composure under pressure.
+poise|noun|graceful bearing; calm confidence|He answered every question with poise.
+finesse|noun|refinement and delicacy in handling a situation|She handled the negotiation with finesse.
+gravitas|noun|dignity and seriousness of manner|His deep, measured voice gave him gravitas.
+charisma|noun|compelling charm that inspires others|Her charisma filled the room.
+tact|noun|sensitivity in dealing with others|He delivered the bad news with tact.
+enunciate|verb|to pronounce words clearly|Enunciate every syllable when you present.
+intonation|noun|the rise and fall of the voice in speaking|A rising intonation turns a statement into a question.
+cadence|noun|a rhythmic flow of sounds or words|The cadence of her speech was hypnotic.
+resonate|verb|to evoke a feeling of shared emotion|His story resonated with the audience.
+melodious|adjective|pleasant-sounding; tuneful|She has a soft, melodious voice.
+emphatic|adjective|showing emphasis; definite|His answer was an emphatic no.
+fluent|adjective|able to express oneself easily and articulately|After three months, she was fluent.
+mellifluous|adjective|sweet and smooth to hear|The narrator had a mellifluous voice.
+inflection|noun|a change in the pitch or tone of a voice|Notice the inflection at the end of her question.
+audible|adjective|able to be heard|Her whisper was barely audible.
+rapport|noun|a close, harmonious understanding between people|She quickly built rapport with the team.
+eloquence|noun|fluent or persuasive speaking or writing|The eloquence of his speech moved everyone.
+verbose|adjective|using more words than needed|The report was verbose and repetitive.
+terse|adjective|sparing in words; abrupt|His terse reply told me he was angry.
+amiable|adjective|friendly and pleasant|Our host was an amiable old gentleman.
+affable|adjective|good-natured and easy to talk to|The chief executive was surprisingly affable.
+engaging|adjective|charming; holding attention|She is an engaging conversationalist.
+gregarious|adjective|fond of company; sociable|He's gregarious and loves a party.
+reticent|adjective|not revealing one's thoughts readily|She was reticent about her past.
+attentive|adjective|paying close attention|An attentive listener asks better questions.
+reciprocate|verb|to respond to a gesture with a similar one|She smiled, and he reciprocated.
+acknowledge|verb|to accept or admit the truth of something|I acknowledge that I was late.
+digress|verb|to leave the main subject temporarily|Forgive me — I digress.
+reiterate|verb|to say again for emphasis|Let me reiterate our main goal.
+clarify|verb|to make clearer|Could you clarify what you mean?
+inquisitive|adjective|curious; eager for knowledge|Inquisitive people make great conversationalists.
+cordial|adjective|warm and friendly|We had a cordial conversation over coffee.
+witty|adjective|showing quick, inventive verbal humour|His witty remark broke the tension.
+persuasive|adjective|good at convincing someone|She wrote a persuasive essay.
+cogent|adjective|clear, logical and convincing|He presented a cogent argument.
+irrefutable|adjective|impossible to deny or disprove|The evidence was irrefutable.
+substantiate|verb|to provide evidence to support a claim|Can you substantiate that claim?
+galvanize|verb|to shock or excite someone into action|Her speech galvanized the volunteers.
+mitigate|verb|to make less severe or painful|We took steps to mitigate the risk.
+bolster|verb|to support or strengthen|Good data will bolster your case.
+refute|verb|to prove a statement to be wrong|She refuted every one of his points.
+rhetoric|noun|the art of effective, persuasive speaking|He studied classical rhetoric.
+conviction|noun|a firmly held belief; certainty|She spoke with deep conviction.
+imperative|adjective|of vital importance; crucial|It is imperative that we act now.
+indispensable|adjective|absolutely necessary|She has become indispensable to the team.
+unequivocal|adjective|leaving no doubt; unambiguous|The answer was an unequivocal yes.
+leverage|verb|to use something to maximum advantage|Leverage your strengths in the interview.
+evocative|adjective|bringing strong images or feelings to mind|The smell of rain is deeply evocative.
+serene|adjective|calm, peaceful and untroubled|The lake was serene at dawn.
+ominous|adjective|suggesting that something bad will happen|Ominous clouds gathered overhead.
+exhilarating|adjective|making one feel very happy and alive|The ride was exhilarating.
+harrowing|adjective|acutely distressing|They told a harrowing tale of survival.
+luminous|adjective|full of light; glowing|Her luminous smile lit the room.
+desolate|adjective|empty and bleak; lonely|The village was desolate after the storm.
+bustling|adjective|full of energetic activity|We wandered through the bustling market.
+tranquil|adjective|free from disturbance; calm|They lived in a tranquil village.
+enthralled|adjective|captivated; held spellbound|The children were enthralled by the story.
+linger|verb|to stay longer than expected; to persist|The scent of jasmine lingered in the air.
+unravel|verb|to come apart; to be solved or explained|Slowly, the mystery began to unravel.
+epiphany|noun|a moment of sudden insight|I had an epiphany in the shower.
+vignette|noun|a brief, evocative description or scene|She opened with a vignette from her childhood.
+diplomatic|adjective|tactful in dealing with people|That was a diplomatic way to say no.
+courteous|adjective|polite, respectful and considerate|The staff were courteous throughout.
+discreet|adjective|careful not to cause offence or reveal secrets|Please be discreet about this matter.
+endeavour|verb|to try hard to do or achieve something|We endeavour to reply within a day.
+facilitate|verb|to make an action or process easier|Clear agendas facilitate better meetings.
+ascertain|verb|to find out for certain|We need to ascertain the facts.
+expedite|verb|to make something happen sooner|Could you expedite the delivery?
+commence|verb|to begin|The ceremony will commence at noon.
+regrettably|adverb|unfortunately|Regrettably, we cannot accept your offer.
+accommodate|verb|to fit in with someone's wishes or needs|We will do our best to accommodate your request.
+appreciative|adjective|feeling or showing gratitude|I'm deeply appreciative of your support.
+amenable|adjective|open and responsive to suggestion|She was amenable to a compromise.
+prerogative|noun|a right or privilege belonging to someone|It's your prerogative to decline.
+unprecedented|adjective|never done or known before|The company saw unprecedented growth.
+impromptu|adjective|done without planning or rehearsal|He gave an impromptu speech at the wedding.
+quip|noun|a witty remark|She answered with a clever quip.
+astute|adjective|quick to judge situations accurately; shrewd|An astute observer notices the small things.
+sagacious|adjective|having good judgement; wise|Her sagacious advice saved the project.
+droll|adjective|amusing in a dry, unusual way|He has a droll sense of humour.
+sardonic|adjective|grimly mocking or cynical|He gave a sardonic laugh.
+ingenious|adjective|clever, original and inventive|What an ingenious solution!
+versatile|adjective|able to adapt to many functions or situations|She is a versatile speaker.
+adroit|adjective|clever or skilful with hands or mind|He was adroit at changing the subject.
+nonchalant|adjective|casually calm and relaxed|She gave a nonchalant shrug.
+repartee|noun|quick, witty conversation and replies|Their repartee entertained the dinner guests.
+anecdote|noun|a short, interesting story about a real incident|He began with a funny anecdote.
+aplomb|noun|self-confidence in a demanding situation|She handled the tough questions with aplomb.
+panache|noun|flamboyant confidence of style|He delivered the speech with panache.
+magnanimous|adjective|generous or forgiving, especially to a rival|She was magnanimous in victory.
+indefatigable|adjective|persisting tirelessly|An indefatigable learner never stops improving.
+perspicacious|adjective|having a ready insight into things|A perspicacious reader spots the hidden theme.
+erudite|adjective|having or showing great knowledge|The professor gave an erudite lecture.
+consummate|adjective|showing great skill; complete|He is a consummate professional.
+unwavering|adjective|steady and resolute; not changing|Her unwavering commitment inspired us all.
+transcend|verb|to go beyond the limits of|Great art transcends language.
+epitomize|verb|to be a perfect example of|She epitomizes grace under pressure.
+flourish|verb|to grow or develop vigorously|Her English flourished in just three months.
+culminate|verb|to reach a climax or final point|Our training will culminate in a final speech.
+zenith|noun|the time when something is most powerful or successful|This speech marks the zenith of my progress.
+sublime|adjective|so excellent as to inspire great admiration|The view from the summit was sublime.
+`).map(([w,p,m,e])=>({w,p,m,e}));
+
+const LESSONS=L(`
+Drop “very”|Replace “very + adjective” with one strong adjective. It sounds instantly more educated.|The film was very good and the ending was very sad.|The film was superb, and the ending was heartbreaking.
+Banish “like” and “basically”|These words buy time but cost credibility. Replace them with nothing at all.|It was, like, basically impossible to get tickets.|It was virtually impossible to get tickets.
+Name the thing|“Thing” and “stuff” are placeholders. Find the exact noun.|There are a lot of things to think about.|There are several factors to consider.
+One strong verb beats verb + adverb|A precise verb paints the picture that an adverb can only describe.|She walked slowly and tiredly into the room.|She trudged into the room.
+Pause instead of “um”|A one-second silence sounds confident; “um” sounds unsure. Let silence do the work.|So, um, the main issue is, uh, timing.|The main issue… is timing.
+Cut the hedges|“Just”, “kind of” and “maybe” shrink your ideas. State them.|I just kind of think maybe we could try it.|I propose we try it.
+Say it in fewer words|Concision is power. If a word adds nothing, remove it.|Due to the fact that it was raining, we made the decision to stay in.|Because it was raining, we stayed in.
+Fewer vs. less|Use “fewer” for things you can count and “less” for things you can’t.|There were less people than last year.|There were fewer people than last year.
+Each, every and neither are singular|“Each of”, “every one of” and “neither of” take a singular verb, whatever follows.|Each of the candidates have a strong record.|Each of the candidates has a strong record.
+Present perfect for time that continues|Use “have + past participle” with “since” and “for” when the situation is still true.|I live here since 2020.|I have lived here since 2020.
+Whom after prepositions|After “to”, “with”, “for” and “from”, use “whom”. It signals real command of English.|To who should I address the letter?|To whom should I address the letter?
+No article for general ideas|Abstract nouns and general plurals take no “the”.|The life is short, and the people are complicated.|Life is short, and people are complicated.
+Prepositions natives use|Learn them as pairs: married to, different from, interested in, capable of.|She is married with a doctor and interested about art.|She is married to a doctor and interested in art.
+“If I were”|For imagined situations, use “were” for every person. It is the hallmark of careful English.|If I was you, I would accept the offer.|If I were you, I would accept the offer.
+Size with precision|Swap “big” and “small” for words with weight: considerable, vast, modest, negligible.|We made a big mistake, but the cost was small.|We made a considerable mistake, but the cost was negligible.
+Say exactly how it was said|“Said” is neutral. Concede, insist, remark, assert and admit add meaning.|He said he had been wrong.|He conceded that he had been wrong.
+Ways of looking|Glance (quickly), scrutinize (closely), peer (with difficulty), survey (all of it).|She looked at the contract very carefully.|She scrutinized the contract.
+The emotional spectrum|Go beyond happy and sad: content, elated, wistful, despondent, exasperated.|I was very sad and tired of everything.|I was utterly despondent.
+Degrees of importance|Important, crucial, pivotal, paramount: climb the ladder as the stakes rise.|This is a very, very important moment for us.|This is a pivotal moment for us.
+Replace “get”|“Get” has a dozen meanings. Choose the exact one: receive, become, obtain, grasp, arrive.|I got angry when I got the letter and didn’t get why.|I became angry when I received the letter and couldn’t grasp why.
+Abstract nouns add polish|Turning an idea into a noun often sounds more measured and mature.|He didn’t want to help, and everyone could see it.|His reluctance to help was plain to see.
+Active voice by default|Say who did what. It is clearer, stronger and more honest.|Mistakes were made by the team.|The team made mistakes.
+Vary your sentence length|Follow a long sentence with a short one. The short one lands like a punch.|It was late and I was tired and I wanted to sleep so I went home.|It was late, and the day had drained every ounce of my energy. I went home.
+Open with a participle|Start with “Having…” or “Faced with…” to link actions elegantly.|I read the report and then I understood the problem.|Having read the report, I understood the problem.
+Keep it parallel|Items in a list should share the same grammatical form.|She enjoys reading, to swim and cooking.|She enjoys reading, swimming and cooking.
+Combine with relative clauses|Join short, choppy sentences with who, which or whose.|I met a woman. She runs a bakery. Her bread is famous.|I met a woman who runs a bakery whose bread is famous.
+Inversion for emphasis|Begin with “Never”, “Rarely” or “Not only”, then invert the verb. Instantly elevated.|I have never seen such talent.|Never have I seen such talent.
+Cleft sentences to spotlight|“What… is” and “It was… that” put the key idea centre stage.|Her patience impressed me.|What impressed me was her patience.
+Adding ideas|Moreover, furthermore, what is more. Retire “and also”.|And also, the price is too high.|Moreover, the price is prohibitive.
+Contrasting ideas|Nevertheless, whereas, that said. Stop starting every sentence with “but”.|It’s cheap. But it’s slow.|It’s inexpensive; that said, it’s slow.
+Cause and effect|Consequently, hence, as a result. Retire “so” as a sentence starter.|So we had to cancel everything.|Consequently, we had to cancel.
+Conceding gracefully|Admittedly, granted, while it is true that. Acknowledge first, then advance.|Okay, it’s hard, but it’s worth it.|Admittedly, it’s demanding — but it’s worth every effort.
+Giving examples|For instance, notably, namely, take… for example.|Like, for example, Paris is expensive.|Take Paris, for instance: it’s remarkably expensive.
+Sequencing a story|Initially, subsequently, ultimately. Retire “and then… and then”.|First we tried, and then we failed, and then we won.|Initially we struggled; subsequently we adapted; ultimately we prevailed.
+Summing up|In short, all things considered, the upshot is. Never “so yeah, basically”.|So yeah, basically it’s good.|All things considered, it’s a sound choice.
+Make vs. do|Make a decision, an effort, progress. Do research, your best, a favour.|We need to do a decision and make some research.|We need to make a decision and do some research.
+Natural pairings|Natives say heavy rain, strong coffee, a broad smile. These pairings are learned, not logical.|There was big rain, so I drank powerful coffee.|There was heavy rain, so I drank strong coffee.
+Adverb + adjective partners|Bitterly disappointed, highly unlikely, deeply grateful, utterly exhausted.|I was very disappointed and very tired.|I was bitterly disappointed and utterly exhausted.
+Idioms with elegance|A well-placed idiom shows ease. Use one at a time, never three in a row.|Losing that job was secretly good for me.|Losing that job was a blessing in disguise.
+Idioms for decisions|Weigh up the options, sit on the fence, a judgement call, the lesser of two evils.|He can’t choose and won’t say what he thinks.|He’s sitting on the fence.
+Idioms for difficulty|An uphill battle, bite the bullet, a steep learning curve, back to the drawing board.|We have to do the painful thing now.|We have to bite the bullet.
+Phrasal verbs vs. formal verbs|Speak with phrasal verbs; write formally with single verbs: investigate, postpone, tolerate.|We need to look into it and put off the meeting.|We need to investigate the matter and postpone the meeting.
+Word stress changes meaning|Nouns often stress the first syllable and verbs the second: REcord and reCORD, PREsent and preSENT.||I’d like to present you with this present, and record it in the record.
+Stress the content words|Stress nouns, main verbs and adjectives; let small words glide. Moving the stress moves the meaning.||I never said she stole the money. I never said she stole the money.
+Link your words|Join a final consonant to the vowel that follows: “turn off” sounds like “tur-noff”. That is what creates flow.||Turn it off. Pick it up. An apple a day.
+The schwa|The relaxed “uh” sound in unstressed syllables is the most common sound in English. Don’t over-pronounce.||About a banana, a camera and a sofa.
+Master “th”|Rest your tongue lightly between your teeth. Voiceless in “think”, voiced in “this”.||I think this is the third thing they thought about.
+Intonation tells the story|Fall at the end of statements and wh-questions; rise for yes-or-no questions.||Where are you going? Are you coming with us?
+Pace and pausing|Aim for 130 to 160 words a minute. Slow down, and pause before your most important point.||There is one thing I want you to remember… just one.
+Better openers|“How are you?” invites “fine”. Open questions invite stories.|How are you? Good?|What’s been keeping you busy lately?
+Show you’re listening|Reflect back what you heard before you respond.|Yeah, yeah, okay.|If I’m hearing you correctly, timing is your main concern.
+Buy time elegantly|Never fill silence with “um”. Use a gracious phrase while you think.|Umm… I don’t know… let me see…|That’s an excellent question — let me give it some thought.
+Ask the second question|The best conversationalists ask a follow-up.|Oh, nice.|What drew you to that in the first place?
+Agree with nuance|Calibrate your agreement: I couldn’t agree more; I’m with you up to a point.|Yes, yes, same.|I couldn’t agree more.
+Interrupt politely|Signal before you cut in, and apologise lightly.|Wait, wait, no, listen.|Sorry to cut in — may I add something?
+Close gracefully|End warmly and leave the door open.|Okay, bye, I have to go.|I won’t keep you any longer — it’s been a real pleasure.
+The rule of three|Three items feel complete and memorable.|It’s fast and it’s cheap.|It’s faster, cheaper and better.
+Contrast for impact|“Not X, but Y” makes your point unforgettable.|This is a good investment.|This is not a cost; it is an investment.
+The rhetorical question|Ask what the audience is already thinking, then answer it.|Health is important.|What could possibly matter more than our health?
+Repetition with purpose|Repeat the opening words of successive sentences to build momentum.|We will try, work hard and not give up.|We will try. We will persevere. We will not give up.
+Concrete beats abstract|Numbers and pictures persuade; adjectives merely describe.|The new system is very efficient.|The new system saves each of us three hours a week.
+Signpost your argument|Tell listeners where you are going, and they will follow you anywhere.|There are reasons, like cost, and also time.|There are two reasons. First, cost. Second, time.
+End with a clear ask|A persuasive talk ends with exactly what you want people to do.|So, yeah, think about it.|Let’s make a decision by Friday.
+Start in the middle|Skip the preamble. Drop listeners straight into the action.|So, it was a normal day and I woke up and…|The phone rang at three in the morning.
+Show, don’t tell|Describe what you would see, not the label.|She was nervous.|Her hands wouldn’t stop trembling.
+Engage the senses|One sound, one smell or one texture makes a scene real.|The market was busy.|The market roared with voices and smelled of cardamom and rain.
+Use dialogue|A single quoted line brings a story to life.|She told me not to go.|“Don’t,” she whispered. “Not tonight.”
+Raise the stakes|What could go wrong? Tension keeps people listening.|I had an exam.|If I failed this exam, I would lose my scholarship.
+The turning point|Every good story has a moment when everything changes.|Then it was fine.|And then, quite suddenly, everything changed.
+Land the point|Close with the lesson in a single, quotable sentence.|So that’s what happened.|That night taught me that courage isn’t the absence of fear — it’s moving anyway.
+Soften with grace|“I’m afraid”, “it might be worth” and “perhaps we could” make firm points feel gentle.|This plan won’t work.|I’m afraid this plan may not deliver what we need.
+Disagree without conflict|Disagree with the idea, never the person.|You’re wrong.|I see it slightly differently.
+Requests that charm|Questions are more courteous than commands.|Send me the file.|Would you mind sending me the file when you have a moment?
+Formal openings|In formal writing, state your purpose elegantly in the first line.|Hey, I want some info about the course.|I am writing to enquire about the course.
+Delivering bad news|Lead with regret, offer an alternative, and stay warm.|We can’t do it.|Unfortunately, we are unable to accommodate this request; however, we could offer an alternative.
+Measured phrasing for reports|In reports, objective phrasing sounds credible: it appears, the data suggest, it is evident that.|I think sales went down because of the price.|The data suggest that the decline in sales was driven by pricing.
+Switch register on demand|Know both versions: kids and children, buy and purchase, help and assist, ask and enquire.|The kids want to buy stuff.|The children would like to purchase a few items.
+The PREP structure|Point, Reason, Example, Point. Answer any question on the spot with poise.|Um, I think yes, because, well, many reasons.|Yes. It saves time — last month alone it saved us forty hours. So yes, absolutely.
+Bridging|Move from a question you don’t love to a point you do.|I don’t know about that.|That’s a fair question — and what matters even more is this.
+Understatement|Saying less than you mean is classically witty.|That was a total disaster.|It wasn’t my finest hour.
+Metaphor and simile|A fresh comparison makes an idea vivid.|The office was very quiet.|The office was as quiet as a library at midnight.
+Reframe the question|Redirect the conversation to the deeper issue.|I don’t know if it’s good or bad.|The real question isn’t whether it’s good, but whether it’s necessary.
+Gentle self-deprecation|A light joke at your own expense builds instant rapport.|I’m bad at directions.|My sense of direction is legendary — for all the wrong reasons.
+The echo close|End by returning to your opening image. It feels complete and polished.|That’s all, thanks.|And so, like that phone call at three in the morning, the best opportunities arrive unannounced.
+Capstone: the two-minute speech|A hook, three points and a memorable close. Use everything you have learned.||Today, speak for two minutes with a hook, three points and an echo close.
+Capstone: the persuasive pitch|Problem, solution, proof, ask.||Pitch an idea in under a minute: problem, solution, proof, ask.
+Capstone: your story|Tell your life in ninety seconds, with a turning point.||Tell your story in ninety seconds, with a turning point and a lesson.
+Capstone: argue both sides|Make the strongest case for the opposing view, then make your own.||Argue for one side, then the other, with equal conviction.
+Capstone: the interview|Answer with PREP, poise and precision.||Answer “Tell me about yourself” in sixty seconds, flawlessly.
+Graduation|Compare today’s speech with Day 1 and hear how far you have come.||Record your final speech, then compare it with Day 1 in Journey.
+`).map(([t,r,b,g])=>({t,r,b,g}));
+
+const UPG=L(`
+I think this is a good idea.|I’m inclined to believe this is an excellent idea.
+Can you help me?|Would you be so kind as to lend me a hand?
+I don’t agree.|I’m afraid I see it rather differently.
+It was very cold.|It was bitterly cold.
+He’s very smart.|He’s remarkably astute.
+I’m very tired.|I’m utterly exhausted.
+That’s a big problem.|That’s a considerable setback.
+I want to say that I’m sorry.|I owe you a sincere apology.
+The food was really good.|The food was exquisite.
+I didn’t understand.|I’m afraid I didn’t quite follow.
+We need to talk about money.|We ought to discuss the budget.
+I’m going to start now.|I’ll begin straight away.
+Thanks a lot for your help.|I’m truly grateful for your help.
+It’s not a big deal.|It’s of little consequence.
+He talks too much.|He’s rather verbose.
+Let me think about it.|Allow me to give it some thought.
+That’s a stupid idea.|I’m not convinced that’s the wisest course.
+I’m really happy.|I’m absolutely delighted.
+She got better quickly.|She made a swift recovery.
+The meeting was boring.|The meeting was rather tedious.
+We have a lot of problems.|We face numerous challenges.
+I’ll do it later.|I’ll attend to it shortly.
+Tell me more.|Do elaborate.
+He’s lying.|I suspect he’s being less than truthful.
+I’m not sure.|I have my reservations.
+It’s very important.|It’s of paramount importance.
+I made a mistake.|I erred, and I take full responsibility.
+This is really hard.|This is genuinely demanding.
+Hurry up.|Let’s pick up the pace, shall we?
+That’s right.|Precisely.
+You’re wrong.|I’m not sure that holds up.
+I can’t come.|Regrettably, I’m unable to attend.
+It’s getting worse.|The situation is deteriorating.
+He was very angry.|He was incensed.
+That was amazing.|That was nothing short of extraordinary.
+She’s very pretty.|She’s strikingly beautiful.
+Let’s meet soon.|Let’s arrange to meet at your earliest convenience.
+It costs too much.|It’s prohibitively expensive.
+I need more time.|I’d appreciate a little more time.
+I like this a lot.|I’m rather fond of this.
+It’s really old.|It’s positively ancient.
+He didn’t care.|He was utterly indifferent.
+That was a bad decision.|That was an ill-judged decision.
+I was scared.|I was apprehensive.
+The room was very messy.|The room was in a state of utter disarray.
+He works really hard.|He’s tremendously diligent.
+That makes sense.|That’s perfectly reasonable.
+I forgot.|It slipped my mind.
+Let’s start the meeting.|Shall we get under way?
+She’s always late.|She’s invariably late.
+It’s raining a lot.|It’s pouring.
+I’m really busy.|I’m inundated at the moment.
+That’s not fair.|That strikes me as rather unjust.
+It was a very nice day.|It was a glorious day.
+Do you understand?|Does that make sense so far?
+I want to buy this.|I’d like to purchase this.
+He got the job.|He secured the position.
+The test was easy.|The exam was straightforward.
+I’m good at English.|I have a strong command of English.
+Everyone was talking about it.|It was the talk of the town.
+We should think about other options.|We ought to weigh up the alternatives.
+I’m really hungry.|I’m famished.
+That’s very kind of you.|That’s awfully generous of you.
+Things are changing fast.|Things are evolving at a remarkable pace.
+He said no.|He declined.
+It’s a really small difference.|The difference is negligible.
+Let’s stop here.|Let’s leave it there for today.
+I agree with you.|I couldn’t agree more.
+That’s a good point.|That’s an excellent point — well made.
+She didn’t say anything.|She remained silent.
+Sorry for the late reply.|Please forgive my belated reply.
+The movie was really sad.|The film was profoundly moving.
+I can do it.|I’m more than capable of handling it.
+Don’t worry.|Rest assured.
+It’s obvious.|It goes without saying.
+I don’t like it.|It’s not entirely to my taste.
+He’s very rich.|He’s extraordinarily wealthy.
+We failed.|We fell short of our goal.
+This is the best.|This is second to none.
+I’m excited.|I’m thrilled at the prospect.
+Can I ask a question?|May I pose a question?
+It happened by chance.|It was pure serendipity.
+That’s interesting.|How fascinating.
+He’s always complaining.|He’s perpetually dissatisfied.
+I’m really grateful.|I’m deeply indebted to you.
+She’s very confident.|She carries herself with remarkable poise.
+Let’s go.|Shall we?
+The ending was surprising.|The ending was a masterful twist.
+I want to improve.|I’m determined to refine my skills.
+I finally did it.|At long last, I’ve accomplished it.
+`).map(([p,s])=>({p,s}));
+
+const WEEKS=[
+['Kill the filler','speak cleanly, with no fillers, hedges or wasted words'],
+['Grammar that never slips','the errors that quietly give learners away, fixed for good'],
+['Precise vocabulary','the exact word, every time'],
+['Sentence craft','structures that sound polished and assured'],
+['Connectors and flow','link ideas so your English glides'],
+['Idioms and collocations','sound native, not textbook'],
+['Rhythm and pronunciation','stress, linking and pace'],
+['Conversation mastery','warm, curious and effortless with anyone'],
+['Persuasion','rhetoric that moves people'],
+['Storytelling','hold a room with a story'],
+['Formal and diplomatic English','courteous, measured and professional'],
+['Wit and impromptu speaking','think on your feet with poise'],
+['Grand finale','bring every skill together']];
+const FOCUS=['Zero fillers: no “um”, “like” or “basically”. Pause instead.','Flawless grammar: slow down and get every verb right.','Use at least two of your new words.','Mix one short, punchy sentence among longer ones.','Use at least three connectors: moreover, nevertheless, consequently…','Slip in one idiom and two strong collocations.','Stress your key words and pause before the main point.','Speak as if to a new acquaintance: warm, curious, engaging.','Use the rule of three and end with a clear call to action.','Tell it as a story: hook, tension, turning point, lesson.','Stay diplomatic: soften, hedge gracefully, remain courteous.','Structure it with PREP: Point, Reason, Example, Point.','Bring everything together: clarity, flow and command.'];
+const TOPICS=['Introduce yourself as if you had just met a chief executive at a conference.','Describe your hometown to someone who has never been there.','What is one skill everyone should learn, and why?','Describe the best meal you have ever eaten.','Should children have smartphones? Take a side.','Tell the story of a time you were completely lost.','Explain your job or studies to a ten-year-old.','What would you do with a year off?','Describe a person who changed your life.','Is social media making us lonelier?','Recommend a book, film or series and convince me to watch it.','What does success mean to you?','Describe your ideal weekend in vivid detail.','What is the biggest challenge facing your city?','Tell me about a mistake you learned from.','Would you rather live in the past or the future?','Explain how to make your favourite dish.','What makes a great leader?','Describe a place where you feel completely at peace.','Should the working week be four days long?','Tell me about your proudest achievement.','What underrated habit improves life the most?','Describe the view from your window as a novelist would.','Is it better to be a specialist or a generalist?','Pitch an invention that would make daily life easier.','What advice would you give your younger self?','Describe a festival or tradition from your culture.','Money or meaning: which matters more in a career?','Tell me about a journey that changed you.','What will the world look like in 2050?','Convince me to visit your country.','What is the most important quality in a friend?','Describe a moment when you felt truly brave.','Should university be free?','Explain why mastering English matters to you.','Describe your morning routine, and how you would improve it.','What is a common belief you disagree with?','Tell a funny story from your childhood.','If you could master any skill instantly, what would it be?','Is technology making us smarter or lazier?','Describe your dream home.','Give a two-minute toast at a close friend’s wedding.','How should we handle failure?','Give a short speech accepting an award.','What have you learned about yourself in this programme so far?'];
+const SHADOW=['Clarity is a courtesy. When you speak plainly, you honour your listener’s time, and they repay you with their attention.','Every great speaker was once a nervous beginner. The difference is simply this: they kept speaking long after it felt uncomfortable.','The river does not hurry, yet it reaches the sea. Let your words flow with the same patient certainty.','Good evening, everyone. Thank you for joining us tonight. I’d like to begin with a simple question: what would you attempt if you knew you could not fail?','Admittedly, the road was longer than we expected. Nevertheless, every mile taught us something we could not have learned any other way.','I’m afraid I see it slightly differently. While your point about cost is well taken, I believe the long-term benefits far outweigh the initial expense.','The morning was crisp and luminous. Somewhere a bell rang, and for a moment the whole city seemed to pause and listen.','Words are tools. A carpenter does not use a hammer for every task, and a speaker should not use “very” for every feeling.','Let me be absolutely clear. This is not a cost; it is an investment — in our people, in our future, and in ourselves.','Thank you for your patience. I appreciate that this has been a frustrating process, and I want to assure you that we are doing everything we can.','She walked into the interview with quiet confidence. She had prepared, she had practised, and now she simply had to be herself.','Never underestimate the power of a pause. In that small silence, your listener catches up, leans in, and waits for what comes next.','Would you mind if I added something? I think there is a dimension to this problem that we haven’t fully considered.','What impressed me most was not her talent, remarkable as it was, but her refusal to stop learning.','The meeting had dragged on for hours. Then, quite suddenly, someone asked the right question, and everything fell into place.','Fluency is not about speed. It is about ease — the ability to find the right word without searching for it.','Ladies and gentlemen, it is a privilege to stand before you. Tonight we celebrate not a single achievement, but a thousand small acts of persistence.','If I’m hearing you correctly, your main concern is timing rather than budget. Is that a fair summary?','Rain drummed against the window as the old man began his story. “It was the winter of my nineteenth year,” he said, “and I had nothing but a suitcase and a dream.”','We could choose the easy path. We could choose the familiar path. Or we could choose the path that makes us proud.','Regrettably, we are unable to accommodate your request at this time. However, we would be delighted to explore alternative arrangements.','Confidence is not the absence of doubt. It is the decision to act well in spite of it.','Having considered every option, I am convinced that the second proposal offers the best balance of ambition and prudence.','There are three reasons I believe this. First, the evidence is compelling. Second, the risks are manageable. Third, the cost of doing nothing is far greater.','It wasn’t my finest hour, I’ll admit. But it taught me that a sense of humour is the best umbrella in any storm.','Language is the dress of thought. Choose it with care, wear it with confidence, and it will open doors you never knew existed.','Excuse me, I don’t believe we’ve met. I’m told you’re the person to talk to about the new project — what drew you to it?','Ultimately, the measure of a conversation is not how much you said, but how well the other person felt heard.','Three months ago, I hesitated before every sentence. Today, I speak with clarity, conviction and, I hope, a little grace.','So let us leave here tonight not merely inspired, but determined — determined to speak with purpose, to listen with patience, and never to stop improving.'];
+const TW=['Red lorry, yellow lorry, red lorry, yellow lorry.','She sells seashells by the seashore.','Unique New York, unique New York, you know you need unique New York.','Three thin thinkers thinking thick, thoughtful thoughts.','Truly rural, truly rural, truly rural.','Whether the weather is warm, whether the weather is hot, we have to put up with the weather, whether we like it or not.','A proper copper coffee pot.','Fresh French fried fish.','Irish wristwatch, Swiss wristwatch.','I thought a thought, but the thought I thought wasn’t the thought I thought I thought.','Betty bought a bit of better butter.','Eleven benevolent elephants.','Peter Piper picked a peck of pickled peppers.','Six slippery snails slid slowly seaward.'];
+const WP=['Write a short email asking your manager for a day off. Make it gracious.','Describe your perfect morning in five vivid sentences.','Review the last film or series you watched.','Argue for or against working from home.','Write a thank-you note to someone who helped you.','Describe a stranger you saw today as a novelist would.','Write a polite but firm complaint about a late delivery.','Summarise a news story you found interesting this week.','What would you change about your city? Persuade the mayor.','Write a birthday toast for a close friend.','Describe a childhood memory using all five senses.','Write the opening paragraph of a cover letter for your dream job.','Explain a hobby you love to a complete beginner.','Disagree, diplomatically, with a colleague’s proposal.','Write a short post about a lesson you learned the hard way.','Describe a storm without using the words “rain” or “wind”.','Write the opening of a conference speech.','Persuade a friend to start learning a new language.','Write an apology that is sincere, not defensive.','Describe the most beautiful place you have ever seen.','Write about a decision that changed your life.','Decline an invitation politely while keeping the relationship warm.','Write a story of under 120 words that ends with a twist.','Explain why reading still matters in the age of video.','Write a product description that makes something ordinary irresistible.','Describe your ideal mentor.','Write a letter to yourself to open in ninety days.','Reply to an angry customer and calm them with words alone.','Write a farewell to a bad habit you are giving up.','Reflect on how your English has changed since day one.'];
+const PH=[['Clarity','Days 1–28','precise, correct and filler-free'],['Flow','Days 29–56','smooth, natural and connected'],['Command','Days 57–84','persuasive, vivid and graceful'],['Mastery','Days 85–90','every skill, together']];
+const MS=[['words','Words of the day',20],['lesson','Eloquence lesson',15],['upgrade','Upgrade drill',30],['shadow','Shadow a speaker',25],['speak','Speak for a minute',40],['write','Write with polish',30]];
+const XP=Object.fromEntries(MS.map(m=>[m[0],m[2]]));
+const LV=[[0,'Novice'],[500,'Apprentice'],[1500,'Conversant'],[3000,'Articulate'],[5000,'Fluent'],[7500,'Eloquent'],[10000,'Orator'],[13000,'Wordsmith']];
+const INT=[0,1,2,4,8,16,32,64];
+const SCEN=[['Job interview','You are a senior hiring manager interviewing the learner for a role they want. Ask one probing question at a time, as a real interviewer would.'],['Networking event','You are a friendly, well-travelled professional meeting the learner at a conference reception. Make engaging small talk and ask about them.'],['Friendly debate','You are a sharp but courteous debate partner. Choose a lively everyday topic, take a clear side, and invite the learner to argue the other.'],['Dinner party','You are a witty, charming guest seated beside the learner at a dinner party. Share small anecdotes and ask about theirs.'],['Negotiation','You are a supplier negotiating price and delivery terms with the learner, who is the buyer. Be firm but fair.'],['Upset customer','You are a frustrated customer whose order arrived late and damaged. The learner is the support agent who must calm you with words alone.']];
+const TONES=['Polished','Formal','Persuasive','Diplomatic','Conversational'];
+const FILL=['u+m+','u+h+','e+r+m+','e+r','hmm+','basically','literally','actually','you know','i mean','kind of','sort of','(?:was|is|it\'s|were|and) like'];
+const WEAK={very:'cut it, or choose a stronger adjective',really:'genuinely, truly — or cut it',good:'excellent, admirable, superb',bad:'poor, dreadful, ill-judged',nice:'pleasant, delightful, gracious',thing:'name it: matter, factor, aspect',things:'factors, matters, details',stuff:'material, belongings, matters','a lot of':'numerous, a great many','a lot':'a great deal, considerably','lots of':'plenty of, numerous',got:'received, became, obtained',get:'obtain, become, receive',big:'substantial, considerable, vast',huge:'immense, enormous',amazing:'remarkable, extraordinary',awesome:'superb, splendid',okay:'acceptable, fine',ok:'acceptable, fine',gonna:'going to',wanna:'want to',gotta:'have to',kinda:'somewhat, rather',just:'usually unnecessary — cut it'};
+
+/* dates */
+const ds=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const today=()=>ds(new Date());
+const pd=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const addDays=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ds(d)};
+const diff=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
+const fmt=s=>pd(s).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+const clamp=v=>Math.max(0,Math.min(100,Math.round(v)));
+
+/* day content */
+const wk=d=>Math.min(12,Math.floor((d-1)/7));
+const ph=d=>Math.min(3,Math.floor((d-1)/28));
+const dWords=d=>[WORDS[(d-1)*2],WORDS[(d-1)*2+1]];
+const dUpg=d=>[0,1,2].map(i=>UPG[((d-1)*3+i)%UPG.length]);
+const dTopic=d=>TOPICS[(d-1)%TOPICS.length];
+const dShadow=d=>SHADOW[(d-1)%SHADOW.length];
+const dTw=d=>TW[(d-1)%TW.length];
+const dWP=d=>WP[(d-1)%WP.length];
+const mDesc={words:d=>dWords(d).map(o=>o.w).join(' · '),lesson:d=>LESSONS[d-1].t,upgrade:()=>'Turn three plain sentences into superior ones',shadow:()=>'Hear a polished speaker, then echo the flow',speak:d=>dTopic(d),write:d=>dWP(d)};
+
+/* state */
+const KEY='eloq90.v1',DKEY='eloq90.drafts';
+const fresh=()=>({v:1,start:today(),xp:0,done:{},log:{},cards:{},sent:{},speaks:[],writes:[],first:null,t:0});
+let S=fresh(),D={},view=null,open=null;
+const mig=o=>{const f=fresh();o=o&&typeof o==='object'?o:{};for(const k in f)if(o[k]===undefined||typeof o[k]!==typeof f[k])o[k]=f[k];if(!Array.isArray(o.speaks))o.speaks=[];if(!Array.isArray(o.writes))o.writes=[];if(!/^\d{4}-\d\d-\d\d$/.test(o.start))o.start=today();return o};
+const lsGet=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let dT;const saveD=()=>{clearTimeout(dT);dT=setTimeout(()=>lsSet(DKEY,D),400)};
+const curDay=()=>Math.min(90,Math.max(1,diff(S.start,today())+1));
+const vd=()=>view||curDay();
+
+/* platform capabilities */
+const HOSTED=!!window.ELOQ_HOSTED;
+const SHIM={
+  async sample(){
+    const h=await fetch('/api/coach',{headers:{accept:'application/json'}});if(!h.ok)return null;const hj=await h.json();if(!hj.ok)return null;
+    const call=async p=>{const t=typeof p==='string'?p:(p||[]).map(m=>m.content).join('\n\n');const r=await fetch('/api/coach',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({prompt:t})});let j={};try{j=await r.json()}catch(e){}if(r.status===429)throw {code:'rate_limited'};if(!r.ok)throw {code:j.error||'error'};return {text:String(j.text||''),truncated:!!j.truncated}};
+    const s=p=>call(p);
+    s.json=async p=>{const {text}=await call(p);const i=text.indexOf('{'),k=text.lastIndexOf('}');try{return JSON.parse(text.slice(i,k+1))}catch(e){throw {code:'bad_json',text}}};
+    return s;
+  },
+  dictation(){
+    const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return null;
+    let sr=null,want=false,fatal=null,done=null,P=()=>{},F=()=>{},St=()=>{};
+    const lang=/^en/i.test(navigator.language||'')?navigator.language:'en-US';
+    return {
+      onPartial(f){P=f},onFinal(f){F=f},onState(f){St=f},
+      start(){return new Promise((resolve,reject)=>{
+        sr=new SR();sr.lang=lang;sr.continuous=true;sr.interimResults=true;want=true;fatal=null;let up=false;
+        sr.onstart=()=>{up=true;St({state:'listening'});resolve()};
+        sr.onresult=e=>{let tmp='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)F({text:r[0].transcript.trim()});else tmp+=r[0].transcript}P({text:tmp.trim()})};
+        sr.onerror=e=>{if(['not-allowed','service-not-allowed','audio-capture','network'].includes(e.error))fatal=e.error;if(!up){want=false;reject({code:e.error==='not-allowed'||e.error==='service-not-allowed'?'not_granted':'error'})}};
+        sr.onend=()=>{if(want&&!fatal){try{sr.start();return}catch(x){}}want=false;St({state:'idle',reason:fatal||'stopped'});if(done){done();done=null}};
+        sr.start();
+      })},
+      stop(){want=false;return new Promise(r=>{if(!sr){r();return}done=r;try{sr.stop()}catch(e){done=null;r()}})}
+    };
+  }
+};
+const use=n=>{try{if(HOSTED)return SHIM[n]?Promise.resolve().then(()=>SHIM[n]()).catch(()=>null):Promise.resolve(null);return window.claude&&window.claude.use?Promise.resolve(window.claude.use(n)).catch(()=>null):Promise.resolve(null)}catch(e){return Promise.resolve(null)}};
+let coach=null,dict=null,tts=null,micT=null,docRef=null,dbOn=false,saving=false,again=false,sT;
+const setSync=t=>{const e=$('#sync');if(e)e.textContent=t};
+function commit(){S.t=Date.now();lsSet(KEY,S);if(dbOn){clearTimeout(sT);sT=setTimeout(flush,1200)}}
+async function flush(){if(!dbOn)return;if(saving){again=true;return}saving=true;try{await docRef.set(JSON.parse(JSON.stringify(S)));setSync('Saved to your Claude account, so it follows you to any device where you open this page.')}catch(e){setSync('Saved in this browser. Account sync failed just now and will retry on your next change.')}saving=false;if(again){again=false;flush()}}
+async function initDb(){
+  const [db,u]=await Promise.all([use('db'),use('user')]);
+  if(!db||!u){setSync(HOSTED?'Saved automatically on this device, and kept when you close the app. To continue on another phone or computer, press Copy my progress here, then Restore there.':'Saved in this browser only. Open this page on claude.ai, signed in, to keep progress in your account.');return}
+  try{
+    const id=await u.id();if(!id)throw 0;
+    docRef=db.doc('data/users/'+id+'/main');
+    const snap=await Promise.race([docRef.get(),new Promise((_,r)=>setTimeout(()=>r('timeout'),10000))]);
+    dbOn=true;
+    if(snap.exists){const r=mig(JSON.parse(JSON.stringify(snap.data())));if((r.t||0)>(S.t||0)){S=r;lsSet(KEY,S);route()}else if((S.t||0)>(r.t||0))flush()}
+    else if(!(snap.metadata&&snap.metadata.fromCache)&&S.t)flush();
+    setSync('Saved to your Claude account, so it follows you to any device where you open this page.');
+  }catch(e){dbOn=false;setSync('Saved in this browser only for now.')}
+}
+function initCaps(){
+  use('sample').then(s=>{coach=s;document.body.classList.add(s?'has-ai':'ai-off')});
+  use('dictation').then(d=>{dict=d;if(!d)return;document.body.classList.add('has-mic');
+    d.onPartial(({text})=>micT&&micT.partial(text));
+    d.onFinal(({text})=>micT&&micT.final(text));
+    d.onState(({state})=>{if(state==='listening')micT&&micT.listening();else if(state==='idle'){const t=micT;micT=null;t&&t.stop()}})});
+  use('tts').then(t=>{tts=t});
+}
+function say(t,slow){if(tts){tts.speak(t,{language:'en',rate:slow?.75:1}).catch(e=>{if(!e||e.code!=='viewer_stopped')sayLocal(t,slow)});return}sayLocal(t,slow)}
+function sayLocal(t,slow){try{const s=window.speechSynthesis;if(!s){toast('Audio isn’t available in this browser.');return}s.cancel();const u=new SpeechSynthesisUtterance(t);const vs=s.getVoices();const v=vs.find(v=>v.lang==='en-GB')||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=slow?.75:.95;s.speak(u)}catch(e){}}
+const SYS='You are an exacting yet warm English eloquence coach. Your learner is following a 90-day programme to speak and write polished, superior, natural English: fluent, precise and elegant, never stiff or pompous. Use British spelling unless the learner clearly uses American spelling. Keep feedback short, specific and encouraging.';
+async function ask(task){
+  const p=SYS+'\n\n'+task+'\n\nReply with JSON only, with no text before or after it.';
+  let v;
+  try{v=await coach.json(p,{modelTier:'default'})}
+  catch(e){const t=e&&typeof e.text==='string'?e.text:'';const i=t.indexOf('{'),k=t.lastIndexOf('}');if(i<0||k<i)throw e;v=JSON.parse(t.slice(i,k+1))}
+  if(typeof v==='string')v=JSON.parse(v);
+  return v||{};
+}
+const errMsg=e=>e&&e.code==='declined'?'The coach could not help with that one. Try rephrasing it.':e&&e.code==='rate_limited'?'Your coach needs a short breather. Try again in a minute.':e&&e.code==='not_granted'?'The coach is switched off for this page.':'The coach couldn’t answer just now. Please try again.';
+async function coachDo(btn,out,fn){
+  if(!coach){out.innerHTML=`<p class="meta">${HOSTED?'The AI coach is not switched on for this site yet. Everything else works.':'The coach runs on Claude. Open this page on claude.ai, signed in, to use it.'}</p>`;return}
+  const t=btn.textContent;btn.disabled=true;btn.textContent='Thinking…';
+  try{await fn()}catch(e){out.innerHTML=`<p class="err">${esc(errMsg(e))}</p>`;if(e&&e.code==='not_granted'){document.body.classList.remove('has-ai');document.body.classList.add('ai-off')}}
+  finally{btn.disabled=false;btn.textContent=t}
+}
+
+/* analysis */
+const rxe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const stem=w=>w.length>6?w.slice(0,w.length-2):w;
+const WEAKK=Object.keys(WEAK).sort((a,b)=>b.length-a.length);
+const FILL_RX=new RegExp(`\\b(?:${FILL.join('|')})\\b`,'gi');
+const WEAK_RX=new RegExp(`\\b(?:${WEAKK.map(rxe).join('|')})\\b`,'gi');
+const lexWords=()=>{const n=Math.min(180,Math.max(curDay(),vd())*2);const s=new Set(WORDS.slice(0,n).map(o=>o.w));for(const w in S.cards)s.add(w);return [...s]};
+function marks(raw){
+  const lex=lexWords();
+  const rx=new RegExp(`\\b(${[...FILL,...WEAKK.map(rxe),...lex.map(w=>rxe(stem(w))+'[a-z]*')].join('|')})\\b`,'gi');
+  return raw.split(rx).map((p,i)=>{
+    if(i%2===0)return esc(p);
+    const lo=p.toLowerCase();
+    if(new RegExp(`^(?:${FILL.join('|')})$`,'i').test(p))return `<mark class="f" title="Filler">${esc(p)}</mark>`;
+    if(WEAK[lo])return `<u class="w" title="${esc(WEAK[lo])}">${esc(p)}</u>`;
+    return `<b class="lx" title="From your lexicon">${esc(p)}</b>`;
+  }).join('');
+}
+function analyse(raw,secs){
+  const words=raw.match(/[A-Za-z’']+/g)||[],n=words.length;
+  const fil=(raw.match(FILL_RX)||[]).length;
+  const weak=(raw.match(WEAK_RX)||[]).map(x=>x.toLowerCase());
+  const lo=raw.toLowerCase();
+  const lex=lexWords().filter(w=>new RegExp(`\\b${rxe(stem(w))}[a-z]*\\b`).test(lo));
+  const first=words.slice(0,150).map(w=>w.toLowerCase());
+  const uniq=first.length?Math.round(100*new Set(first).size/first.length):0;
+  const lr=n?words.filter(w=>w.length>=8).length/n:0;
+  const min=secs>=5?secs/60:0,wpm=min?Math.round(n/min):null;
+  const flu=wpm==null?null:clamp(100-Math.max(0,115-wpm)*1.2-Math.max(0,wpm-175)*1.5);
+  const fpm=min?+(fil/min).toFixed(1):null;
+  const cla=clamp(100-(min?fil/min:fil/Math.max(n,1)*130)*7);
+  const ric=clamp((uniq-40)*1.6+lr*300+lex.length*6);
+  const pre=clamp(100-(weak.length/Math.max(n,1))*900);
+  const parts=[flu,cla,ric,pre].filter(v=>v!=null);
+  return {raw,n,fil,weak,lex,uniq,wpm,fpm,flu,cla,ric,pre,score:Math.round(parts.reduce((a,b)=>a+b,0)/parts.length)};
+}
+const verdict=s=>s>=90?'Superior':s>=75?'Polished':s>=60?'Capable':s>=40?'Developing':'Getting started';
+function mHTML(a){
+  const rows=[a.flu!=null&&['Fluency',a.flu,`${a.wpm} words a minute${a.wpm<110?' — a touch slow; aim for 130 to 160':a.wpm>175?' — slow down a little':' — a natural, confident pace'}`],
+    ['Clarity',a.cla,a.fil?`${a.fil} filler${a.fil>1?'s':''}${a.fpm!=null?` (${a.fpm} a minute)`:''} — highlighted below`:'no fillers — excellent'],
+    ['Richness',a.ric,`${a.uniq}% unique words${a.lex.length?` · lexicon words used: ${a.lex.join(', ')}`:''}`],
+    ['Precision',a.pre,a.weak.length?`${a.weak.length} weak word${a.weak.length>1?'s':''} to upgrade`:'no weak words']].filter(Boolean);
+  const tips=[...new Set(a.weak)].map(w=>`<li><b>${esc(w)}</b> → ${esc(WEAK[w]||'')}</li>`).join('');
+  return `<div class="res"><div class="score"><b>${a.score}</b><span>${verdict(a.score)}</span></div><div class="mts">${rows.map(([k,v,t])=>`<div class="mt"><span>${k}</span><div class="track"><i style="width:${v}%"></i></div><em>${v}</em><small>${esc(t)}</small></div>`).join('')}</div><p class="hl">${marks(a.raw)}</p></div>${tips?`<ul class="tips">${tips}</ul>`:''}`;
+}
+function fixesHTML(r){
+  const fx=r.fixes||r.corrections||r.changes||[];const up=r.upgraded||r.rewrite||'';
+  return `<div class="coach">${r.score!=null||r.verdict?`<p class="cv">${r.score!=null?`<b>${esc(r.score)}</b>`:''}${esc(r.verdict||'')}</p>`:''}${(r.strengths||[]).length?`<p><strong>What worked:</strong> ${esc(r.strengths.join(' · '))}</p>`:''}${fx.map(f=>`<div class="fix"><s>${esc(f.said||f.from)}</s><b>${esc(f.better||f.to)}</b><small>${esc(f.why)}</small></div>`).join('')}${up?`<div class="upg"><span>How a superior speaker would put it</span><p>${esc(up)}</p><div class="row"><button class="btn" data-say="${esc(up)}">Listen</button></div></div>`:''}</div>`;
+}
+const norm=s=>(String(s).toLowerCase().match(/[a-z0-9’']+/g)||[]).map(w=>w.replace(/[’']/g,''));
+function match(ref,said){const a=norm(ref),b=norm(said);const m=new Array(b.length+1).fill(0);for(let i=1;i<=a.length;i++){let prev=0;for(let j=1;j<=b.length;j++){const tmp=m[j];m[j]=a[i-1]===b[j-1]?prev+1:Math.max(m[j],m[j-1]);prev=tmp}}return Math.round(100*m[b.length]/Math.max(a.length,1))}
+
+/* progress */
+function streak(){let n=0;const d=new Date();if((S.log[ds(d)]||0)<3)d.setDate(d.getDate()-1);while((S.log[ds(d)]||0)>=3){n++;d.setDate(d.getDate()-1)}return n}
+const lvl=()=>{let i=0;while(i<LV.length-1&&S.xp>=LV[i+1][0])i++;return i};
+const dueList=()=>{const t=today();return Object.entries(S.cards).filter(([,c])=>c.due<=t).sort((a,b)=>a[1].b-b[1].b).map(([w])=>w)};
+const doneN=d=>Object.keys(S.done[d]||{}).length;
+function complete(d,k){
+  const dn=S.done[d]||(S.done[d]={});if(dn[k])return;
+  const l0=lvl();dn[k]=1;S.xp+=XP[k];const t=today();S.log[t]=(S.log[t]||0)+1;
+  if(k==='words')for(const o of dWords(d))if(!S.cards[o.w])S.cards[o.w]={b:0,due:addDays(t,1)};
+  commit();
+  const n=doneN(d),l1=lvl();
+  toast(l1>l0?`Level up — you are now ${LV[l1][1]}`:n===6?`Day ${d} complete. Magnificent work.`:`+${XP[k]} XP · ${MS.find(m=>m[0]===k)[1]} done`);
+  const sec=$(`.m[data-k="${k}"]`);if(sec){sec.classList.add('done');sec.querySelector('.tick').innerHTML=CHK;sec.querySelector('.xp').textContent='Done'}
+  renderStats();drawRiver();renderProg();renderRev();
+}
+let tT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tT);tT=setTimeout(()=>t.classList.remove('show'),2800)}
+
+/* today */
+function renderToday(){
+  const d=vd(),c=curDay(),w=wk(d),p=ph(d);
+  $('#hphase').textContent=`${['Phase one','Phase two','Phase three','Finale'][p]} · ${PH[p][0]}: ${PH[p][2]}`;
+  $('#hday').textContent='Day '+d;
+  $('#htheme').textContent=(w<12?`Week ${w+1}: `:'')+WEEKS[w][0]+' — '+WEEKS[w][1]+'.';
+  $('#backtoday').hidden=d===c;$('#prevd').disabled=d<=1;$('#nextd').disabled=d>=90;
+  renderStats();drawRiver();renderMissions();renderRev();
+}
+function renderStats(){
+  const d=vd(),li=lvl(),nx=LV[li+1],mast=Object.values(S.cards).filter(c=>c.b>=4).length;
+  $('#stats').innerHTML=[[streak(),'day streak'],[S.xp.toLocaleString(),LV[li][1]+(nx?` · ${(nx[0]-S.xp).toLocaleString()} XP to ${nx[1]}`:'')],[Object.keys(S.cards).length,`words learned · ${mast} mastered`],[`${doneN(d)}/6`,d===curDay()?'missions today':`missions on day ${d}`]].map(([a,b])=>`<div><dt>${esc(b)}</dt><dd>${esc(a)}</dd></div>`).join('');
+}
+function renderProg(){const d=vd(),dn=S.done[d]||{},n=doneN(d);$('#mprog').textContent=n===6?'Day complete — superb work.':`${n} of 6 done · ${MS.filter(m=>!dn[m[0]]).reduce((a,m)=>a+m[2],0)} XP still to earn`}
+function renderRev(){const n=dueList().length;$('#revbar').innerHTML=n?`<div class="rev"><p><b>${n} word${n>1?'s':''} due for review.</b> Two minutes now keeps them yours for good.</p><a class="btn pri" href="#words">Review now</a></div>`:''}
+function drawRiver(){
+  const svg=$('#river'),W=svg.clientWidth;if(!W)return;
+  const rowH=W<520?56:70,top=30,H=rowH*3+top+8,pad=Math.round(rowH*.62);
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('height',H);
+  const rows=[[1,28],[29,56],[57,90]];
+  const P=(r,t)=>{const tt=r%2?1-t:t;return [pad+tt*(W-2*pad),top+r*rowH+rowH/2+Math.sin(t*Math.PI*3)*rowH*.13]};
+  let path='';
+  for(let r=0;r<3;r++){for(let k=0;k<=80;k++){const [x,y]=P(r,k/80);path+=(r===0&&k===0?'M':'L')+x.toFixed(1)+' '+y.toFixed(1)}
+    if(r<2){const [x,y]=P(r,1),y2=P(r+1,0)[1],c=r%2?-rowH*.62:rowH*.62;path+=`C${(x+c).toFixed(1)} ${y.toFixed(1)} ${(x+c).toFixed(1)} ${y2.toFixed(1)} ${x.toFixed(1)} ${y2.toFixed(1)}`}}
+  const c=curDay(),v=vd(),pos={};
+  rows.forEach(([a,b],r)=>{for(let d=a;d<=b;d++)pos[d]=P(r,(d-a+.5)/(b-a+1))});
+  const big=W>=520;let dots='';
+  for(let d=1;d<=90;d++){const [x,y]=pos[d],n=doneN(d);
+    if(d===c)dots+=`<circle class="pulse" cx="${x}" cy="${y}" r="13" fill="none" stroke="#ff6a45" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${big?8:6.5}" fill="#ff6a45" data-day="${d}"><title>Today, day ${d}</title></circle>`;
+    else dots+=`<circle cx="${x}" cy="${y}" r="${n===6?(big?6:4.5):n?(big?5:4):(d<c?(big?4.5:3.5):(big?3.5:2.6))}" fill="${n===6?'#ffffff':n?'#cdeef2':d<c?'none':'rgb(205 238 242 / .35)'}" ${d<c&&!n?'stroke="rgb(205 238 242 / .55)" stroke-width="1.5"':''} data-day="${d}"><title>Day ${d}: ${n} of 6 missions</title></circle>`;
+    if(d===v&&v!==c)dots+=`<circle cx="${x}" cy="${y}" r="${big?11:9}" fill="none" stroke="#fff" stroke-width="2" pointer-events="none"/>`;}
+  const lab=[[1,'Clarity',0],[29,'Flow',1],[57,'Command',2],[85,'Mastery',2]].map(([d,t,r])=>{const end=r%2===1||d===85,x=d===85?pos[90][0]:pos[d][0],y=pos[d][1];return `<text x="${x}" y="${y-rowH*.36}" text-anchor="${end?'end':'start'}" fill="#cdeef2" font-family="Fraunces, Georgia, serif" font-size="${big?16:13}" font-weight="650">${t}<tspan font-family="Figtree, sans-serif" font-weight="500" font-size="${big?13:11}" fill-opacity=".75"> · day ${d}</tspan></text>`}).join('');
+  const [tx,ty]=pos[c];
+  svg.innerHTML=`<path d="${path}" fill="none" stroke="rgb(205 238 242 / .14)" stroke-width="${rowH*.34}" stroke-linecap="round" stroke-linejoin="round"/><path d="${path}" fill="none" stroke="rgb(205 238 242 / .3)" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>${lab}${dots}<text x="${tx}" y="${ty+rowH*.44}" text-anchor="middle" fill="#ff8f72" font-family="Figtree, sans-serif" font-weight="700" font-size="${big?13:11}">today</text>`;
+}
+function renderMissions(){
+  const d=vd(),dn=S.done[d]||{};
+  $('#missions').innerHTML=MS.map(([k,t,x])=>`<section class="m${dn[k]?' done':''}${open===k?' open':''}" data-k="${k}"><button class="mh" data-act="toggle" data-k="${k}" aria-expanded="${open===k}"><span class="tick">${dn[k]?CHK:''}</span><b>${t}</b><small>${esc(mDesc[k](d))}</small><span class="xp">${dn[k]?'Done':'+'+x+' XP'}</span></button>${open===k?`<div class="mb">${MB[k](d)}</div>`:''}</section>`).join('');
+  renderProg();
+  $$('#missions [data-draft]').forEach(t=>{if(!t.value&&D[t.dataset.draft])t.value=D[t.dataset.draft]});
+  wrMeta();showTime();
+}
+const micBtn=(id,label,extra='')=>`<button class="mic${extra}" data-act="mic" data-for="${id}" data-label="${label}"${extra?' data-timed="1"':''}>${MIC}<span>${label}</span></button>`;
+const MB={
+  words:d=>dWords(d).map(o=>`<div class="word"><div class="wh"><h3>${esc(o.w)}</h3><span class="pos">${esc(o.p)}</span><button class="ic" data-say="${esc(o.w)}. ${esc(o.e)}" aria-label="Hear ${esc(o.w)}">${SPK}</button></div><p class="mean">${esc(o.m)}</p><p class="ex">“${esc(o.e)}”</p><label for="s-${o.w}">Use it in a sentence of your own</label><textarea id="s-${o.w}" rows="2" data-draft="sw${o.w}" placeholder="A sentence using “${esc(o.w)}”…">${esc(D['sw'+o.w]??S.sent[o.w]??'')}</textarea><div class="row"><button class="btn ai" data-act="checkword" data-w="${esc(o.w)}">Check with coach</button></div><div class="fb" id="fb-${o.w}"></div></div>`).join('')+`<div class="row end"><button class="btn pri" data-act="savewords">Save my sentences</button></div>`,
+  lesson:d=>{const l=LESSONS[d-1];return `<h3>${esc(l.t)}</h3><p class="rule">${esc(l.r)}</p><div class="pair">${l.b?`<p class="weak"><span>Instead of</span>${esc(l.b)}</p>`:''}<p class="strong"><span>${l.b?'Say':'Say it aloud'}</span>${esc(l.g)} <button class="ic" data-say="${esc(l.g)}" aria-label="Listen">${SPK}</button></p></div><label for="lx">Your turn: write an example of your own</label><textarea id="lx" rows="2" data-draft="lx${d}"></textarea><div class="row"><button class="btn ai" data-act="checklesson">Check with coach</button><button class="btn pri" data-act="donelesson">Got it</button></div><div class="fb" id="fb-lx"></div>`},
+  upgrade:d=>dUpg(d).map((u,i)=>`<div class="up"><p class="plain">${esc(u.p)}</p><label class="sr" for="u${i}">Your superior version</label><textarea id="u${i}" rows="2" data-draft="u${d}-${i}" placeholder="Your superior version…"></textarea><div class="model" id="m${i}" hidden><span>Model answer</span>${esc(u.s)} <button class="ic" data-say="${esc(u.s)}" aria-label="Listen">${SPK}</button></div><div class="fb" id="fbu${i}"></div></div>`).join('')+`<div class="row"><button class="btn pri" data-act="reveal">Reveal model answers</button><button class="btn ai" data-act="gradeup">Grade with coach</button></div><p class="meta" id="upmsg"></p>`,
+  shadow:d=>{const p=dShadow(d),tw=dTw(d);return `<div class="warm"><p><span>Diction warm-up: say it three times, faster each time</span>${esc(tw)}</p><button class="ic" data-say="${esc(tw)}" aria-label="Listen">${SPK}</button></div><blockquote id="shp">${esc(p)}</blockquote><div class="row"><button class="btn" data-say="${esc(p)}">Listen</button><button class="btn" data-say="${esc(p)}" data-slow="1">Listen slowly</button><button class="btn" data-act="hideshadow" aria-pressed="false">Hide the text</button></div><label for="sh-in">Now echo it, matching the rhythm. Speak with the mic, or type it from memory.</label><div class="mic-row"><textarea id="sh-in" rows="3"></textarea>${micBtn('sh-in','Speak')}</div><div class="row"><button class="btn pri" data-act="scoreshadow">Score my echo</button></div><div id="sh-out"></div>`},
+  speak:d=>`<p class="topic">${esc(dTopic(d))}</p><p class="focus"><b>Focus:</b> ${esc(FOCUS[wk(d)])}</p><div class="rec">${micBtn('sp-in','Start speaking',' big')}<output id="sp-time" aria-label="Time spoken">0:00</output><button class="btn" data-act="clearsp">Clear</button></div><label for="sp-in">Transcript — speak with the mic, or type exactly what you would say</label><textarea id="sp-in" rows="5" data-draft="sp${d}"></textarea><div class="row"><button class="btn pri" data-act="analyse">Analyse my speech</button><button class="btn ai" data-act="coachspeak">Coach feedback</button></div><div id="sp-out"></div>`,
+  write:d=>`<p class="topic">${esc(dWP(d))}</p><label for="wr-in">Write at least 60 words</label><textarea id="wr-in" rows="8" data-draft="wr${d}"></textarea><p class="meta" id="wr-meta"></p><div class="row"><button class="btn pri" data-act="analysewrite">Check my writing</button><button class="btn ai" data-act="coachwrite">Polish with coach</button></div><div id="wr-out"></div>`
+};
+function wrMeta(){const t=$('#wr-in'),m=$('#wr-meta');if(!t||!m)return;const n=(t.value.match(/[A-Za-z’']+/g)||[]).length;m.textContent=`${n} word${n===1?'':'s'}${n<60?` · ${60-n} to go`:' · ready to check'}`}
+let rec={secs:0,t0:0},tick=0,lastSp='',lastWr='';
+function logWrite(raw,d,score){if(raw===lastWr)return;lastWr=raw;S.writes.push({d:today(),day:d,s:Math.round(+score||0)});S.writes=S.writes.slice(-60);commit()}
+function showTime(){const o=$('#sp-time');if(!o)return;const s=Math.floor(rec.secs+(rec.t0?(Date.now()-rec.t0)/1000:0));o.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`}
+
+/* practice */
+let CH={sc:0,msgs:[]},tone='Polished',DR=[];
+function renderPractice(){
+  $('#scen').innerHTML=SCEN.map((s,i)=>`<button class="btn" data-act="scen" data-i="${i}" aria-pressed="${CH.sc===i}">${esc(s[0])}</button>`).join('');
+  $('#tones').innerHTML=TONES.map(t=>`<button class="btn" data-act="tone" data-t="${t}" aria-pressed="${tone===t}">${t}</button>`).join('');
+  if(!$('#poin').value&&D.poin)$('#poin').value=D.poin;
+  renderChat();renderDrills();
+}
+function renderChat(){
+  const l=$('#chatlog');
+  l.innerHTML=CH.msgs.length?CH.msgs.map(m=>m.r==='p'?`<div class="bub p"><p>${esc(m.t)}</p><button class="ic" data-say="${esc(m.t)}" aria-label="Listen">${SPK}</button></div>`:`<div class="bub u"><p>${esc(m.t)}</p>${m.b?`<div class="cn"><span>Superior version</span>${esc(m.b)}</div>`:''}${m.tip?`<small>${esc(m.tip)}</small>`:''}</div>`).join(''):`<p class="empty">Pick a scene and press Begin scene. Your partner speaks first.</p>`;
+  l.scrollTop=l.scrollHeight;
+  $('#beginbtn').textContent=CH.msgs.length?'Restart scene':'Begin scene';
+}
+let chatBusy=false;
+function chatTurn(btn){
+  if(chatBusy)return;chatBusy=true;
+  coachDo(btn,$('#chaterr'),async()=>{
+    $('#chaterr').textContent='';
+    const sc=SCEN[CH.sc],has=CH.msgs.some(m=>m.r==='u');
+    const hist=CH.msgs.map(m=>(m.r==='p'?'Partner: ':'Learner: ')+m.t).join('\n');
+    const r=await ask(`Task: role-play conversation practice.\nScenario: ${sc[1]}\nStay in character as the partner. Reply in one to three natural spoken sentences and give the learner something to respond to.\n${CH.msgs.length?`Conversation so far:\n${hist}\n`:'Open the conversation now.\n'}${has?'Also coach the learner’s latest message: "better" is the same meaning in polished, natural, superior English that is easy to say aloud; "tip" is one short, specific note on grammar, word choice or style (if it was already excellent, say so).\nReturn JSON: {"reply":"…","better":"…","tip":"…"}':'Return JSON: {"reply":"…"}'}`);
+    const last=[...CH.msgs].reverse().find(m=>m.r==='u');
+    if(has&&last){last.b=String(r.better||'');last.tip=String(r.tip||'');S.xp+=5;commit()}
+    CH.msgs.push({r:'p',t:String(r.reply||'…')});renderChat();
+  }).finally(()=>{chatBusy=false});
+}
+function renderDrills(){$('#drlist').innerHTML=DR.map((x,i)=>`<div class="up"><p class="plain">${esc(x.plain)}</p><label class="sr" for="dr${i}">Your superior version</label><textarea id="dr${i}" rows="2" placeholder="Your superior version…"></textarea><div class="model" id="drm${i}" hidden><span>${esc(x.why||'Model answer')}</span>${esc(x.superior)} <button class="ic" data-say="${esc(x.superior)}" aria-label="Listen">${SPK}</button></div><div class="row"><button class="btn" data-act="drillrev" data-i="${i}">Reveal</button></div></div>`).join('')}
+
+/* words */
+let RQ=[],showA=false;
+function renderWords(){RQ=dueList();renderFlash();renderLex();lexSum()}
+function lexSum(){const tot=Object.keys(S.cards).length,m=Object.values(S.cards).filter(c=>c.b>=4).length;$('#lexsum').textContent=tot?`${tot} word${tot>1?'s':''} learned, ${m} mastered, ${RQ.length} due today. Each word returns just before you would forget it; four successful reviews and it is mastered.`:'Finish “Words of the day” to start your lexicon. Each word returns for review just before you would forget it.'}
+function renderFlash(){
+  const f=$('#flash');
+  if(!RQ.length){const nx=Object.values(S.cards).map(c=>c.due).sort()[0];f.innerHTML=`<div class="fc empty"><h2>All caught up</h2><p class="meta">${nx?`Your next review is on ${esc(fmt(nx))}.`:'New words arrive with each day’s first mission.'}</p><a class="btn pri" href="#today">Back to today</a></div>`;return}
+  const w=RQ[0],o=WORDS.find(x=>x.w===w)||{w,p:'',m:'',e:''};
+  f.innerHTML=`<div class="fc"><p class="meta">${RQ.length} to review</p><h2>${esc(w)}</h2><p class="pos">${esc(o.p)}</p><button class="ic" data-say="${esc(w)}" aria-label="Hear it">${SPK}</button>${showA?`<p class="mean">${esc(o.m)}</p><p class="ex">“${esc(o.e)}”</p>${S.sent[w]?`<p class="yours"><span>Your sentence</span>${esc(S.sent[w])}</p>`:''}<div class="grades">${['Forgot','Hard','Good','Easy'].map((g,i)=>`<button class="btn${i===2?' pri':''}" data-act="grade" data-g="${i}">${g}</button>`).join('')}</div>`:`<p class="meta">Recall the meaning out loud, then check.</p><button class="btn pri" data-act="showcard">Show meaning</button>`}</div>`;
+}
+function renderLex(){
+  const q=$('#lexq').value.toLowerCase().trim(),n=Math.min(180,curDay()*2),t=today();
+  const list=WORDS.filter((o,i)=>(i<n||S.cards[o.w])&&(!q||o.w.includes(q)||o.m.toLowerCase().includes(q)));
+  $('#lexlist').innerHTML=list.length?list.map(o=>{const c=S.cards[o.w];const st=!c?['New','']:c.b>=4?['Mastered','m']:c.due<=t?['Due now','l']:['Learning',''];return `<div class="lx-i"><div><h3>${esc(o.w)}</h3><span class="st ${st[1]}">${st[0]}</span> <span class="pos">${esc(o.p)}</span></div><button class="ic" data-say="${esc(o.w)}. ${esc(o.e)}" aria-label="Hear ${esc(o.w)}">${SPK}</button><p>${esc(o.m)}</p></div>`}).join(''):'<p class="meta">No words match.</p>';
+}
+
+/* journey */
+function renderJourney(){
+  const c=curDay(),tot=Object.values(S.done).reduce((a,dn)=>a+Object.keys(dn).length,0),pct=Math.round(tot/540*100);
+  $('#jtitle').textContent=tot?`You are ${pct}% of the way to superior English`:'Your 90 days to superior English begin today';
+  $('#jsub').textContent=`Day ${c} of 90 · started ${fmt(S.start)} · graduation on ${fmt(addDays(S.start,89))} · ${streak()}-day streak`;
+  $('#cal').innerHTML=Array.from({length:90},(_,i)=>{const d=i+1,n=doneN(d);return `<button class="cd${d===c?' now':''}${d>c&&!n?' fut':''}" data-day="${d}" style="--f:${(n/6).toFixed(2)}" aria-label="Day ${d}: ${n} of 6 missions">${d}</button>`}).join('');
+  const mast=Object.values(S.cards).filter(x=>x.b>=4).length,les=Object.values(S.done).filter(x=>x.lesson).length;
+  const avg=a=>a.length?Math.round(a.reduce((s,x)=>s+(+x.s||0),0)/a.length):0;
+  const sp=avg(S.speaks.slice(-5)),wr=avg(S.writes.slice(-5));
+  $('#skills').innerHTML=[[`${mast}`,'of 180 words mastered',mast/180*100],[`${les}`,'of 90 lessons completed',les/90*100],[sp?`${sp}`:'—','speaking score, last five sessions',sp],[wr?`${wr}`:'—','writing score, last five pieces',wr],[S.xp.toLocaleString(),`XP · ${LV[lvl()][1]}`,Math.min(100,S.xp/13000*100)]].map(([a,b,p])=>`<div class="sk"><b>${esc(a)}</b><span>${esc(b)}</span><div class="track"><i style="width:${p}%"></i></div></div>`).join('');
+  $('#plan').innerHTML=PH.map((p,pi)=>`<div class="phase${ph(c)===pi?' cur':''}"><h3>${p[0]}</h3><p class="meta">${p[1]} · ${p[2]}</p>${WEEKS.map((w,wi)=>[w,wi]).filter(([,wi])=>Math.min(3,Math.floor(wi/4))===pi).map(([w,wi])=>{const a=wi*7+1,b=wi===12?90:a+6;let n=0;for(let d=a;d<=b;d++)n+=doneN(d);const tot=(b-a+1)*6;return `<div class="wk"><p>${wi<12?`Week ${wi+1}: `:''}${esc(w[0])} <small>· days ${a}–${b}</small></p><div class="track"><i style="width:${n/tot*100}%"></i></div></div>`}).join('')}</div>`).join('');
+  const f=S.first,lt=S.speaks[S.speaks.length-1];
+  $('#cmp').innerHTML=f&&lt&&S.speaks.length>1?`<div class="cmp">${[['Your first recording',f],['Your latest',lt]].map(([t,s])=>`<div><h3>${t}</h3><p class="meta">Day ${s.day}${s.w?` · ${s.w} words a minute`:''}${s.f!=null?` · ${s.f} fillers a minute`:''}</p><b>${esc(s.s)}</b><p>“${esc(s.x)}${s.x.length>=280?'…':''}”</p></div>`).join('')}</div>`:'';
+  const tr=S.speaks.slice(-10);
+  $('#trend').innerHTML=tr.length?tr.map(s=>`<div class="tr"><span>Day ${s.day}</span><div class="track"><i style="width:${s.s}%"></i></div><em>${esc(s.s)}</em><small>${s.w?s.w+' wpm':''}${s.w&&s.f!=null?' · ':''}${s.f!=null?s.f+' fillers/min':''}</small></div>`).join(''):'<p class="meta">Your scores appear here after your first “Speak for a minute”. Your very first recording is kept, so on Day 90 you can hear how far you have come.</p>';
+  $('#startd').value=S.start;
+}
+
+/* routing */
+const VIEWS=['today','practice','words','journey'];
+function route(){
+  const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'today';
+  VIEWS.forEach(x=>{$('#v-'+x).hidden=x!==v});
+  $$('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(v==='today')renderToday();else if(v==='practice')renderPractice();else if(v==='words')renderWords();else renderJourney();
+}
+function stopMic(){if(micT&&dict)dict.stop().catch(()=>{})}
+function setView(d){d=Math.max(1,Math.min(90,d));stopMic();view=d===curDay()?null:d;open=null;rec={secs:0,t0:0};if(location.hash&&location.hash!=='#today')location.hash='today';else route();window.scrollTo({top:0})}
+
+/* actions */
+const ACT={
+  toggle(b){stopMic();const k=b.dataset.k;open=open===k?null:k;lsSet('eloq90.ui',{open,day:vd(),date:today()});renderMissions();if(open){const s=$(`.m[data-k="${k}"]`);s&&s.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}},
+  prev(){setView(vd()-1)},next(){setView(vd()+1)},gotoday(){setView(curDay())},
+  savewords(){const d=vd();let ok=0;for(const o of dWords(d)){const v=$('#s-'+o.w).value.trim(),fb=$('#fb-'+o.w);if(v)S.sent[o.w]=v;if(v&&v.toLowerCase().includes(o.w.slice(0,Math.min(5,o.w.length)))){ok++;if(!fb.innerHTML)fb.innerHTML='<p class="good">Saved.</p>'}else fb.innerHTML=`<p class="err">Use “${esc(o.w)}” in your sentence.</p>`}commit();if(ok===2)complete(d,'words')},
+  checkword(b){const w=b.dataset.w,o=WORDS.find(x=>x.w===w),s=$('#s-'+w).value.trim(),out=$('#fb-'+w);if(!s){out.innerHTML='<p class="err">Write a sentence first.</p>';return}
+    coachDo(b,out,async()=>{const r=await ask(`Task: check vocabulary use.\nWord: "${w}" (${o.p}), meaning "${o.m}".\nLearner's sentence: "${s}"\nReturn JSON: {"correct":true or false,"feedback":"one or two short sentences","better":"a polished version of their sentence that uses the word naturally"}`);out.innerHTML=`<p class="${r.correct?'good':'err'}">${r.correct?'Correct.':'Not quite.'} <span style="color:var(--ink);font-weight:400">${esc(r.feedback)}</span></p>${r.better?`<p class="better"><span>Polished</span>${esc(r.better)}</p>`:''}`})},
+  donelesson(){complete(vd(),'lesson')},
+  checklesson(b){const d=vd(),l=LESSONS[d-1],s=$('#lx').value.trim(),out=$('#fb-lx');if(!s){out.innerHTML='<p class="err">Write an example of your own first.</p>';return}
+    coachDo(b,out,async()=>{const r=await ask(`Task: check whether the learner applied today's lesson.\nLesson: "${l.t}" — ${l.r}\nLearner's example: "${s}"\nReturn JSON: {"applied":true or false,"feedback":"one or two short sentences","better":"a superior version of their example that applies the lesson"}`);out.innerHTML=`<p class="${r.applied?'good':'err'}">${r.applied?'Well applied.':'Not quite there.'} <span style="color:var(--ink);font-weight:400">${esc(r.feedback)}</span></p>${r.better?`<p class="better"><span>Superior version</span>${esc(r.better)}</p>`:''}`;if(r.applied)complete(d,'lesson')})},
+  reveal(){const d=vd(),us=dUpg(d);if(us.some((u,i)=>!$('#u'+i).value.trim())){$('#upmsg').textContent='Attempt all three first — even a rough try trains your ear.';return}us.forEach((u,i)=>{$('#m'+i).hidden=false});$('#upmsg').textContent='Compare closely: what did the model do that you did not? Say each model answer aloud twice.';complete(d,'upgrade')},
+  gradeup(b){const d=vd(),us=dUpg(d),out=$('#upmsg');if(us.some((u,i)=>!$('#u'+i).value.trim())){out.textContent='Attempt all three first.';return}
+    coachDo(b,out,async()=>{const r=await ask(`Task: grade three sentence upgrades. For each, the learner rewrote a plain sentence in superior English.\n${us.map((u,i)=>`${i+1}. Plain: "${u.p}" — Learner: "${$('#u'+i).value.trim()}"`).join('\n')}\nReturn JSON: {"items":[{"score":1 to 10,"feedback":"one short sentence","polished":"the best superior version, natural and speakable"}]} with exactly three items in order.`);(r.items||[]).slice(0,3).forEach((it,i)=>{$('#fbu'+i).innerHTML=`<p><b class="pill">${esc(it.score)}/10</b> ${esc(it.feedback)}</p><p class="better"><span>Coach’s version</span>${esc(it.polished)}</p>`;$('#m'+i).hidden=false});out.textContent='';complete(d,'upgrade')})},
+  hideshadow(b){const q=$('#shp'),on=q.classList.toggle('blur');b.setAttribute('aria-pressed',on);b.textContent=on?'Show the text':'Hide the text'},
+  scoreshadow(){const d=vd(),p=dShadow(d),said=$('#sh-in').value,out=$('#sh-out');if(!said.trim()){out.innerHTML='<p class="err">Speak or type your echo first.</p>';return}
+    $('#shp').classList.remove('blur');const sc=match(p,said),sw=new Set(norm(said));
+    const html=p.split(/(\s+)/).map(t=>{const n=norm(t)[0];return n&&!sw.has(n)?`<mark class="f">${esc(t)}</mark>`:esc(t)}).join('');
+    out.innerHTML=`<div class="res"><div class="score"><b>${sc}%</b><span>${sc>=92?'Flawless echo':sc>=78?'Excellent':sc>=60?'Good — nearly there':'Keep practising'}</span></div><p class="meta">${sc<100?'Highlighted words were missed or changed. ':''}${sc<60?'Listen once more, then try again.':'Now say it once more, a little smoother and with feeling.'}</p><p class="hl">${html}</p></div>`;
+    if(sc>=60)complete(d,'shadow')},
+  mic(b){
+    if(!dict)return;
+    if(micT){dict.stop().catch(()=>{});return}
+    const ta=$('#'+b.dataset.for);if(!ta)return;
+    let fin=ta.value.trim();const timed=!!b.dataset.timed,lab=b.querySelector('span');
+    micT={partial(t){ta.value=(fin+' '+t).trim()},final(t){fin=(fin+' '+t).trim();ta.value=fin;ta.dispatchEvent(new Event('input',{bubbles:true}))},
+      listening(){b.classList.add('on');lab.textContent='Stop';if(timed&&!rec.t0){rec.t0=Date.now();clearInterval(tick);tick=setInterval(showTime,250)}},
+      stop(){b.classList.remove('on');lab.textContent=b.dataset.label;if(timed&&rec.t0){rec.secs+=(Date.now()-rec.t0)/1000;rec.t0=0;clearInterval(tick);showTime()}ta.value=fin;ta.dispatchEvent(new Event('input',{bubbles:true}))}};
+    dict.start().catch(e=>{const t=micT;micT=null;t&&t.stop();if(e&&e.code==='not_granted'){document.body.classList.remove('has-mic');toast('Microphone declined — you can type instead.')}else toast('The microphone didn’t start. Try again.')});
+  },
+  clearsp(){if(micT)return;rec={secs:0,t0:0};const t=$('#sp-in');t.value='';D['sp'+vd()]='';saveD();showTime();$('#sp-out').innerHTML=''},
+  analyse(){const d=vd(),raw=$('#sp-in').value.trim(),out=$('#sp-out'),a=analyse(raw,rec.secs);
+    if(a.n<15){out.innerHTML='<p class="err">Say a little more — aim for at least 30 words, about a minute.</p>';return}
+    out.innerHTML=(a.n<30?'<p class="err">A good start. Reach 30 words to complete the mission.</p>':'')+mHTML(a);
+    if(a.n>=30){if(raw!==lastSp){lastSp=raw;const r={d:today(),day:d,s:a.score,w:a.wpm,f:a.fpm,x:raw.slice(0,280)};if(!S.first)S.first=r;S.speaks.push(r);S.speaks=S.speaks.slice(-60);commit()}complete(d,'speak')}},
+  coachspeak(b){const d=vd(),raw=$('#sp-in').value.trim(),out=$('#sp-out');if((raw.match(/\S+/g)||[]).length<15){out.innerHTML='<p class="err">Speak a little more first — at least 15 words.</p>';return}
+    coachDo(b,out,async()=>{const r=await ask(`Task: give feedback on a short spoken answer.\nTopic: "${dTopic(d)}"\nThis week's focus: ${FOCUS[wk(d)]}\nTranscript from speech recognition (ignore missing punctuation and capitals): """${raw}"""\nReturn JSON: {"score":0 to 100,"verdict":"one encouraging sentence","strengths":["…","…"],"fixes":[{"said":"exact phrase they used","better":"superior version","why":"short reason"}],"upgraded":"their answer as an eloquent native speaker would say it, no longer than theirs"}. Give three to five fixes, most impactful first.`);
+      const a=analyse(raw,rec.secs);out.innerHTML=mHTML(a)+fixesHTML(r);
+      if(a.n>=30){if(raw!==lastSp){lastSp=raw;const rr={d:today(),day:d,s:+r.score||a.score,w:a.wpm,f:a.fpm,x:raw.slice(0,280)};if(!S.first)S.first=rr;S.speaks.push(rr);S.speaks=S.speaks.slice(-60);commit()}complete(d,'speak')}})},
+  analysewrite(){const d=vd(),raw=$('#wr-in').value.trim(),out=$('#wr-out'),a=analyse(raw,0);
+    if(!a.n){out.innerHTML='<p class="err">Write something first.</p>';return}
+    const sn=raw.split(/[.!?]+/).filter(s=>s.trim()).length,avg=sn?Math.round(a.n/sn):0;
+    out.innerHTML=(a.n<60?`<p class="err">${60-a.n} more words to complete this mission.</p>`:'')+mHTML(a)+`<p class="meta">${sn} sentence${sn===1?'':'s'}, averaging ${avg} words${avg>26?' — try splitting the longest one':avg<9&&sn>2?' — try combining a few for flow':''}.</p>`;
+    if(a.n>=60){logWrite(raw,d,a.score);complete(d,'write')}},
+  coachwrite(b){const d=vd(),raw=$('#wr-in').value.trim(),out=$('#wr-out');if((raw.match(/\S+/g)||[]).length<20){out.innerHTML='<p class="err">Write a little more first — at least 20 words.</p>';return}
+    coachDo(b,out,async()=>{const r=await ask(`Task: polish the learner's writing.\nPrompt they answered: "${dWP(d)}"\nText: """${raw}"""\nReturn JSON: {"score":0 to 100,"level":"CEFR level such as B2 or C1","verdict":"one encouraging sentence","corrections":[{"from":"exact phrase from their text","to":"superior version","why":"short reason"}],"rewrite":"their text rewritten in polished, superior English, keeping their ideas and voice"}. Give three to six corrections, most important first.`);
+      out.innerHTML=fixesHTML({...r,verdict:(r.level?r.level+' · ':'')+(r.verdict||'')});
+      const n=(raw.match(/[A-Za-z’']+/g)||[]).length;if(n>=60){logWrite(raw,d,+r.score||analyse(raw,0).score);complete(d,'write')}else out.insertAdjacentHTML('afterbegin',`<p class="err">${60-n} more words to complete this mission.</p>`)})},
+  scen(b){CH={sc:+b.dataset.i,msgs:[]};renderPractice()},
+  begin(b){CH.msgs=[];renderChat();chatTurn(b)},
+  send(b){const t=$('#chatin'),v=t.value.trim();if(!v||chatBusy)return;if(!CH.msgs.length){$('#chaterr').textContent='Press Begin scene first, so your partner can open.';return}CH.msgs.push({r:'u',t:v});t.value='';renderChat();chatTurn(b)},
+  tone(b){tone=b.dataset.t;$$('[data-act=tone]').forEach(x=>x.setAttribute('aria-pressed',x===b))},
+  polish(b){const raw=$('#poin').value.trim(),out=$('#poout');if(!raw){out.innerHTML='<p class="err">Paste or write something first.</p>';return}
+    if(!coach){out.innerHTML='<p class="meta">Without the Claude coach, here is a local check of your text.</p>'+mHTML(analyse(raw,0));return}
+    coachDo(b,out,async()=>{const r=await ask(`Task: rewrite the learner's text in superior English with a ${tone.toLowerCase()} tone. Keep their meaning; make it natural, elegant and precise, never pompous.\nText: """${raw}"""\nReturn JSON: {"rewrite":"…","changes":[{"from":"phrase from their text","to":"your version","why":"short reason"}]} with up to five of the most instructive changes.`);
+      out.innerHTML=`<div class="upg"><span>${esc(tone)} version</span><p id="porw">${esc(r.rewrite)}</p><div class="row"><button class="btn" data-say="${esc(r.rewrite)}">Listen</button><button class="btn" data-act="copy" data-src="porw">Copy</button></div></div>`+fixesHTML({changes:r.changes||[]})})},
+  copy(b){const t=$('#'+b.dataset.src).textContent;try{navigator.clipboard.writeText(t).then(()=>toast('Copied'),()=>toast('Copy was blocked — select the text instead.'))}catch(e){toast('Copy was blocked — select the text instead.')}},
+  drill(b){const topic=$('#drtopic').value.trim(),out=$('#drerr');out.textContent='';
+    if(!coach){const pool=[...UPG].sort(()=>Math.random()-.5).slice(0,5);DR=pool.map(u=>({plain:u.p,superior:u.s,why:'Model answer'}));renderDrills();return}
+    coachDo(b,out,async()=>{const c=curDay(),r=await ask(`Task: create five fresh "upgrade" drills for a learner on day ${c} of 90 (${PH[ph(c)][0]} phase). Each drill is a plain, everyday English sentence${topic?` about ${topic}`:''} and a superior version: polished, natural and speakable, using precise vocabulary or an elegant structure. Vary the techniques.\nReturn JSON: {"items":[{"plain":"…","superior":"…","why":"the technique, in a few words"}]}`);DR=(r.items||[]).slice(0,5);renderDrills()})},
+  drillrev(b){$('#drm'+b.dataset.i).hidden=false},
+  showcard(){showA=true;renderFlash()},
+  grade(b){const g=+b.dataset.g,w=RQ[0],c=S.cards[w],t=today();if(!c)return;
+    if(g===0){c.b=0;c.due=t}else{if(g===1)c.b=Math.max(1,c.b);else c.b=Math.min(7,c.b+(g===2?1:2));c.due=addDays(t,g===1?1:INT[c.b])}
+    S.xp+=2;commit();showA=false;RQ=dueList();if(g===0)RQ=RQ.filter(x=>x!==w).concat(w);renderFlash();renderLex();lexSum()},
+  savestart(){const v=$('#startd').value;if(!/^\d{4}-\d\d-\d\d$/.test(v)||v>today()){toast('Choose a start date that is today or earlier.');return}S.start=v;view=null;commit();renderJourney();toast(`Start date set — today is day ${curDay()}.`)},
+  copyall(){try{navigator.clipboard.writeText(JSON.stringify(S)).then(()=>toast('Progress copied. Paste it somewhere safe.'),()=>toast('Copy was blocked by the browser.'))}catch(e){toast('Copy was blocked by the browser.')}},
+  restore(){try{const o=JSON.parse($('#restorein').value);if(!o||!o.start||typeof o.done!=='object')throw 0;S=mig(o);commit();$('#restorein').value='';toast('Progress restored.');renderJourney()}catch(e){toast('That backup could not be read.')}},
+  reset(){$('#resetrow').innerHTML='<span class="err">Erase everything?</span><button class="btn pri" data-act="resetyes">Yes, reset</button><button class="btn" data-act="resetno">Cancel</button>'},
+  resetno(){$('#resetrow').innerHTML='<button class="btn" data-act="reset">Reset all progress</button>'},
+  resetyes(){S=fresh();D={};lsSet(DKEY,D);view=null;open=null;commit();ACT.resetno();toast('A fresh start. Day 1 begins now.');renderJourney()}
+};
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-say]');if(s){say(s.dataset.say,!!s.dataset.slow);return}
+  const b=e.target.closest('[data-act]');if(b&&ACT[b.dataset.act]){ACT[b.dataset.act](b,e);return}
+  const c=e.target.closest('[data-day]');if(c)setView(+c.dataset.day);
+});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset&&t.dataset.draft){D[t.dataset.draft]=t.value;saveD()}if(t.id==='wr-in')wrMeta();if(t.id==='lexq')renderLex()});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&e.target.id==='chatin'){e.preventDefault();ACT.send($('#sendbtn'))}});
+window.addEventListener('hashchange',()=>{stopMic();route();window.scrollTo({top:0})});
+const ro=new ResizeObserver(()=>drawRiver());ro.observe($('#river'));
+
+function initHosted(){
+  if(!HOSTED)return;
+  document.body.classList.add('hosted');
+  $$('.needai').forEach(e=>{e.textContent='The AI coach is not switched on for this site yet. Everything else works.'});
+  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('/sw.js').catch(()=>{});
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
+  let ev=null;const b=$('#installbtn');
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;b.hidden=false});
+  b.addEventListener('click',async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;b.hidden=true});
+  window.addEventListener('appinstalled',()=>{b.hidden=true;toast('Installed. Open Eloquence 90 from your home screen.')});
+  window.addEventListener('online',()=>{if(coach)return;SHIM.sample().then(c=>{if(!c)return;coach=c;document.body.classList.remove('ai-off');document.body.classList.add('has-ai')}).catch(()=>{})});
+}
+function start(h){
+  h=h||{};S=mig(h.S||lsGet(KEY));D=h.D||lsGet(DKEY)||{};open=h.open||null;view=h.view||null;
+  const ui=lsGet('eloq90.ui');if(!h.S&&ui&&ui.date===today()&&ui.day===curDay())open=ui.open||null;
+  const seen=lsGet('eloq90.seen');if(S.t&&seen&&seen!==today())setTimeout(()=>toast(`Welcome back. Day ${curDay()} is ready${streak()?` — ${streak()}-day streak`:''}.`),600);lsSet('eloq90.seen',today());
+  route();initCaps();initDb();initHosted();
+}
+const HOT=window.claude&&window.claude.hot;
+if(HOT&&HOT.snapshot)HOT.snapshot(()=>({S,D,open,view}));
+if(HOT&&HOT.ready)HOT.ready(start);else start(HOT&&HOT.data||{});
+}
+</script>
+</body>
+</html>

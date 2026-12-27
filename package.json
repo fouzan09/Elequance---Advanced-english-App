@@ -1,0 +1,17 @@
+{
+  "name": "eloquence90",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Superior English in 90 days: daily missions, speaking analysis and an AI coach.",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "artifact": "sed '/<!--hosted-->/d' public/index.html > artifact.html"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
