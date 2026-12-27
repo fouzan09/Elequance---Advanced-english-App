@@ -11,7 +11,9 @@
 
 import Anthropic from "@anthropic-ai/sdk";
 
-const client = new Anthropic(); // reads ANTHROPIC_API_KEY
+// Pasted keys sometimes carry spaces, a newline or quotes: clean them up.
+const API_KEY = (process.env.ANTHROPIC_API_KEY || "").trim().replace(/^["']|["']$/g, "");
+const client = new Anthropic({ apiKey: API_KEY || "missing" });
 const MODEL = process.env.COACH_MODEL || "claude-opus-5-6";
 const EFFORT = process.env.COACH_EFFORT || "low";
 const LIMIT = Number(process.env.COACH_LIMIT_PER_HOUR || 60);
@@ -47,7 +49,9 @@ export default async function handler(req, res) {
 
   // The app calls GET first to see whether the coach is switched on.
   if (req.method === "GET") {
-    return res.status(200).json({ ok: Boolean(process.env.ANTHROPIC_API_KEY) });
+    if (!API_KEY) return res.status(200).json({ ok: false, reason: "no_key" });
+    if (!API_KEY.startsWith("sk-ant-")) return res.status(200).json({ ok: false, reason: "key_format" });
+    return res.status(200).json({ ok: true, model: MODEL });
   }
   if (req.method !== "POST") {
     res.setHeader("Allow", "GET, POST");
@@ -70,13 +74,22 @@ export default async function handler(req, res) {
       system: SYSTEM,
       messages: [{ role: "user", content: prompt }],
     };
-    const response = HAS_FALLBACKS
-      ? await client.beta.messages.create({
+    let response;
+    if (HAS_FALLBACKS) {
+      try {
+        response = await client.beta.messages.create({
           ...params,
           betas: ["server-side-fallback-2026-07-01"],
           fallbacks: "default",
-        })
-      : await client.messages.create(params);
+        });
+      } catch (error) {
+        // If the account can't use the fallback option, ask again without it.
+        if (!(error instanceof Anthropic.BadRequestError)) throw error;
+        response = await client.messages.create(params);
+      }
+    } else {
+      response = await client.messages.create(params);
+    }
 
     if (response.stop_reason === "refusal") {
       return res.status(422).json({ error: "declined" });
@@ -87,18 +100,16 @@ export default async function handler(req, res) {
       .join("");
     return res.status(200).json({ text, truncated: response.stop_reason === "max_tokens" });
   } catch (error) {
-    if (error instanceof Anthropic.RateLimitError) {
-      return res.status(429).json({ error: "rate_limited" });
-    }
-    if (error instanceof Anthropic.AuthenticationError) {
-      console.error("Coach: the API key was rejected. Check ANTHROPIC_API_KEY.");
-      return res.status(500).json({ error: "not_configured" });
-    }
-    if (error instanceof Anthropic.APIError) {
-      console.error(`Coach: Claude API error ${error.status}: ${error.message}`);
-      return res.status(502).json({ error: "upstream" });
-    }
-    console.error("Coach: unexpected error", error);
-    return res.status(500).json({ error: "server_error" });
+    // Tell the app exactly what went wrong, so the reason shows on screen.
+    const detail = String((error && error.error && error.error.error && error.error.error.message) || (error && error.message) || "").slice(0, 300);
+    console.error(`Coach: ${error && error.status ? `Claude API error ${error.status}: ` : ""}${detail}`);
+    if (error instanceof Anthropic.AuthenticationError) return res.status(502).json({ error: "bad_key", detail });
+    if (error instanceof Anthropic.PermissionDeniedError) return res.status(502).json({ error: "no_access", detail });
+    if (error instanceof Anthropic.NotFoundError) return res.status(502).json({ error: "model_unavailable", detail });
+    if (error instanceof Anthropic.RateLimitError) return res.status(429).json({ error: "rate_limited", detail });
+    if (error instanceof Anthropic.BadRequestError) return res.status(502).json({ error: "rejected", detail });
+    if (error instanceof Anthropic.APIConnectionError) return res.status(502).json({ error: "network", detail });
+    if (error instanceof Anthropic.APIError) return res.status(502).json({ error: "busy", detail });
+    return res.status(500).json({ error: "server_error", detail });
   }
 }

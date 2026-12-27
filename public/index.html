@@ -93,6 +93,8 @@ label{display:block;font-weight:600;font-size:15px;margin:16px 0 6px}
 body:not(.has-ai) .ai{display:none!important}
 body:not(.has-mic) .mic{display:none!important}
 .needai{display:none;color:var(--mut);font-size:15px}
+.coachnote{margin:-6px 0 16px;padding:12px 16px;border-radius:14px;background:var(--card)}
+.coachnote:empty{display:none!important}
 body.ai-off .needai{display:block}
 .word{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
 .wh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -250,6 +252,7 @@ body:not(.hosted) .hostonly{display:none!important}
   </div>
   <div class="wrap sec">
     <div class="sh"><h2>Today’s missions</h2><p id="mprog"></p></div>
+    <p class="needai coachnote" id="coachnote"></p>
     <div id="missions" class="mgrid"></div>
     <div id="revbar"></div>
   </div>
@@ -770,11 +773,12 @@ const curDay=()=>Math.min(90,Math.max(1,diff(S.start,today())+1));
 const vd=()=>view||curDay();
 
 /* platform capabilities */
-const HOSTED=!!window.ELOQ_HOSTED;
+const HOSTED=!!window.ELOQ_HOSTED;let coachOff='';
 const SHIM={
   async sample(){
-    const h=await fetch('/api/coach',{headers:{accept:'application/json'}});if(!h.ok)return null;const hj=await h.json();if(!hj.ok)return null;
-    const call=async p=>{const t=typeof p==='string'?p:(p||[]).map(m=>m.content).join('\n\n');const r=await fetch('/api/coach',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({prompt:t})});let j={};try{j=await r.json()}catch(e){}if(r.status===429)throw {code:'rate_limited'};if(!r.ok)throw {code:j.error||'error'};return {text:String(j.text||''),truncated:!!j.truncated}};
+    let hj={};try{const h=await fetch('/api/coach',{headers:{accept:'application/json'}});hj=h.ok?await h.json():{reason:'no_function'}}catch(e){hj={reason:'offline'}}
+    if(!hj.ok){coachOff=hj.reason||'off';return null}
+    const call=async p=>{const t=typeof p==='string'?p:(p||[]).map(m=>m.content).join('\n\n');const r=await fetch('/api/coach',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({prompt:t})});let j={};try{j=await r.json()}catch(e){}if(r.status===429)throw {code:'rate_limited',message:j.detail||''};if(!r.ok)throw {code:j.error||'http_'+r.status,message:j.detail||''};return {text:String(j.text||''),truncated:!!j.truncated}};
     const s=p=>call(p);
     s.json=async p=>{const {text}=await call(p);const i=text.indexOf('{'),k=text.lastIndexOf('}');try{return JSON.parse(text.slice(i,k+1))}catch(e){throw {code:'bad_json',text}}};
     return s;
@@ -816,7 +820,7 @@ async function initDb(){
   }catch(e){dbOn=false;setSync('Saved in this browser only for now.')}
 }
 function initCaps(){
-  use('sample').then(s=>{coach=s;document.body.classList.add(s?'has-ai':'ai-off')});
+  use('sample').then(s=>{coach=s;document.body.classList.add(s?'has-ai':'ai-off');if(!s&&HOSTED){$$('.needai').forEach(e=>{e.textContent=offMsg()});renderCoachNote()}});
   use('dictation').then(d=>{dict=d;if(!d)return;document.body.classList.add('has-mic');
     d.onPartial(({text})=>micT&&micT.partial(text));
     d.onFinal(({text})=>micT&&micT.final(text));
@@ -834,9 +838,12 @@ async function ask(task){
   if(typeof v==='string')v=JSON.parse(v);
   return v||{};
 }
-const errMsg=e=>e&&e.code==='declined'?'The coach could not help with that one. Try rephrasing it.':e&&e.code==='rate_limited'?'Your coach needs a short breather. Try again in a minute.':e&&e.code==='not_granted'?'The coach is switched off for this page.':'The coach couldn’t answer just now. Please try again.';
+const OFF={no_key:'The AI coach is switched off: this site has no Claude API key yet.',key_format:'The AI coach is switched off: the Claude API key on this site does not look right. It should start with sk-ant-.',no_function:'The AI coach is switched off: the coach function was not found on this site.',offline:'The AI coach needs an internet connection.'};
+const offMsg=()=>OFF[coachOff]||'The AI coach is switched off on this site. Everything else works.';
+const ERR={bad_key:'The coach could not start: the Claude API key on this site was rejected.',no_access:'The coach could not start: this API key is not allowed to use the model.',model_unavailable:'The coach could not start: the model is not available on this API account.',rejected:'The Claude API refused the request.',network:'The coach could not reach Claude. Please try again.',busy:'Claude is busy right now. Please try again in a moment.'};
+const errMsg=e=>e&&ERR[e.code]?ERR[e.code]+(e.message?' ('+e.message+')':''):e&&e.code==='declined'?'The coach could not help with that one. Try rephrasing it.':e&&e.code==='rate_limited'?'Your coach needs a short breather. Try again in a minute.':e&&e.code==='not_granted'?'The coach is switched off for this page.':'The coach couldn’t answer just now. Please try again.';
 async function coachDo(btn,out,fn){
-  if(!coach){out.innerHTML=`<p class="meta">${HOSTED?'The AI coach is not switched on for this site yet. Everything else works.':'The coach runs on Claude. Open this page on claude.ai, signed in, to use it.'}</p>`;return}
+  if(!coach){out.innerHTML=`<p class="meta">${esc(HOSTED?offMsg():'The coach runs on Claude. Open this page on claude.ai, signed in, to use it.')}</p>`;return}
   const t=btn.textContent;btn.disabled=true;btn.textContent='Thinking…';
   try{await fn()}catch(e){out.innerHTML=`<p class="err">${esc(errMsg(e))}</p>`;if(e&&e.code==='not_granted'){document.body.classList.remove('has-ai');document.body.classList.add('ai-off')}}
   finally{btn.disabled=false;btn.textContent=t}
@@ -924,6 +931,7 @@ function renderStats(){
   const d=vd(),li=lvl(),nx=LV[li+1],mast=Object.values(S.cards).filter(c=>c.b>=4).length;
   $('#stats').innerHTML=[[streak(),'day streak'],[S.xp.toLocaleString(),LV[li][1]+(nx?` · ${(nx[0]-S.xp).toLocaleString()} XP to ${nx[1]}`:'')],[Object.keys(S.cards).length,`words learned · ${mast} mastered`],[`${doneN(d)}/6`,d===curDay()?'missions today':`missions on day ${d}`]].map(([a,b])=>`<div><dt>${esc(b)}</dt><dd>${esc(a)}</dd></div>`).join('');
 }
+function renderCoachNote(){const n=$('#coachnote');if(n)n.textContent=coach?'':offMsg()+' Your answers are checked by the built-in checker instead.'}
 function renderProg(){const d=vd(),dn=S.done[d]||{},n=doneN(d);$('#mprog').textContent=n===6?'Day complete — superb work.':`${n} of 6 done · ${MS.filter(m=>!dn[m[0]]).reduce((a,m)=>a+m[2],0)} XP still to earn`}
 function renderRev(){const n=dueList().length;$('#revbar').innerHTML=n?`<div class="rev"><p><b>${n} word${n>1?'s':''} due for review.</b> Two minutes now keeps them yours for good.</p><a class="btn pri" href="#words">Review now</a></div>`:''}
 function drawRiver(){
@@ -1125,14 +1133,13 @@ const ro=new ResizeObserver(()=>drawRiver());ro.observe($('#river'));
 function initHosted(){
   if(!HOSTED)return;
   document.body.classList.add('hosted');
-  $$('.needai').forEach(e=>{e.textContent='The AI coach is not switched on for this site yet. Everything else works.'});
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('/sw.js').catch(()=>{});
   try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
   let ev=null;const b=$('#installbtn');
   window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;b.hidden=false});
   b.addEventListener('click',async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;b.hidden=true});
   window.addEventListener('appinstalled',()=>{b.hidden=true;toast('Installed. Open Eloquence 90 from your home screen.')});
-  window.addEventListener('online',()=>{if(coach)return;SHIM.sample().then(c=>{if(!c)return;coach=c;document.body.classList.remove('ai-off');document.body.classList.add('has-ai')}).catch(()=>{})});
+  window.addEventListener('online',()=>{if(coach)return;SHIM.sample().then(c=>{if(!c)return;coach=c;coachOff='';document.body.classList.remove('ai-off');document.body.classList.add('has-ai');renderCoachNote()}).catch(()=>{})});
 }
 function start(h){
   h=h||{};S=mig(h.S||lsGet(KEY));D=h.D||lsGet(DKEY)||{};open=h.open||null;view=h.view||null;
